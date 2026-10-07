@@ -353,7 +353,6 @@
       <a href="#home" class="text-gold border-b-2 border-gold pb-1">Home</a>
       <a href="#about" class="text-white/85 hover:text-gold transition">About</a>
       <a href="#events" class="text-white/85 hover:text-gold transition">Events</a>
-      <a href="#experiences" class="text-white/85 hover:text-gold transition">Experiences</a>
       <a href="#gallery" class="text-white/85 hover:text-gold transition">Gallery</a>
       <a href="#contact" class="text-white/85 hover:text-gold transition">Contact</a>
     </nav>
@@ -383,7 +382,6 @@
         <a href="#home" class="px-3 py-3 rounded-lg text-gold bg-gold/10">Home</a>
         <a href="#about" class="px-3 py-3 rounded-lg text-white/85 hover:bg-white/5 transition">About</a>
         <a href="#events" class="px-3 py-3 rounded-lg text-white/85 hover:bg-white/5 transition">Events</a>
-        <a href="#experiences" class="px-3 py-3 rounded-lg text-white/85 hover:bg-white/5 transition">Experiences</a>
         <a href="#gallery" class="px-3 py-3 rounded-lg text-white/85 hover:bg-white/5 transition">Gallery</a>
         <a href="#contact" class="px-3 py-3 rounded-lg text-white/85 hover:bg-white/5 transition">Contact</a>
       </nav>
@@ -2580,7 +2578,7 @@
   // ---------- Navbar Scrollspy (IntersectionObserver) ----------
   const desktopNavLinks = Array.from(document.querySelectorAll('nav.lg\\:flex > a[href^="#"]'));
   const mobileNavLinks = Array.from(document.querySelectorAll('#mobile-menu nav a[href^="#"]'));
-  const scrollspyIds = ['home', 'about', 'events', 'experiences', 'gallery', 'contact'];
+  const scrollspyIds = ['home', 'about', 'events', 'gallery', 'contact'];
   const scrollspySections = scrollspyIds.map(id => document.getElementById(id)).filter(Boolean);
 
   function setActiveNavLink(id) {
