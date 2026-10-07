@@ -2095,6 +2095,26 @@
   </div>
 </div>
 
+<!-- Timed "Rate your experience" prompt (appears after 1 min of active browsing) -->
+<div id="review-prompt" role="dialog" aria-modal="false" aria-labelledby="review-prompt-title" aria-hidden="true" class="fixed bottom-24 left-1/2 z-[90] w-[calc(100%-2rem)] max-w-sm -translate-x-1/2 translate-y-6 opacity-0 pointer-events-none transition-all duration-500 ease-out">
+  <div class="relative bg-night-card/90 backdrop-blur-xl border border-amber-500/40 rounded-2xl shadow-2xl shadow-black/60 p-5 text-center">
+    <button type="button" id="review-prompt-close" aria-label="Close" class="absolute top-3 right-3 w-7 h-7 rounded-full border border-white/15 flex items-center justify-center text-slate-400 hover:text-gold hover:border-gold transition">
+      <i data-lucide="x" class="w-3.5 h-3.5"></i>
+    </button>
+    <p class="text-gold font-semibold tracking-[0.3em] text-[10px] mb-1">QUICK QUESTION</p>
+    <h3 id="review-prompt-title" class="font-display font-bold text-lg text-white mb-1">Enjoying the SBC vibe?</h3>
+    <p class="text-slate-400 text-xs mb-4">Tap a star to rate your experience at Siargao Beach Club.</p>
+    <div class="flex items-center justify-center gap-1.5 mb-4" id="review-prompt-stars">
+      <button type="button" data-prompt-rating="1" aria-label="Rate 1 star" class="review-prompt-star p-0.5 text-white/25 hover:scale-110 transition"><i data-lucide="star" class="w-8 h-8"></i></button>
+      <button type="button" data-prompt-rating="2" aria-label="Rate 2 stars" class="review-prompt-star p-0.5 text-white/25 hover:scale-110 transition"><i data-lucide="star" class="w-8 h-8"></i></button>
+      <button type="button" data-prompt-rating="3" aria-label="Rate 3 stars" class="review-prompt-star p-0.5 text-white/25 hover:scale-110 transition"><i data-lucide="star" class="w-8 h-8"></i></button>
+      <button type="button" data-prompt-rating="4" aria-label="Rate 4 stars" class="review-prompt-star p-0.5 text-white/25 hover:scale-110 transition"><i data-lucide="star" class="w-8 h-8"></i></button>
+      <button type="button" data-prompt-rating="5" aria-label="Rate 5 stars" class="review-prompt-star p-0.5 text-white/25 hover:scale-110 transition"><i data-lucide="star" class="w-8 h-8"></i></button>
+    </div>
+    <button type="button" id="review-prompt-later" class="text-slate-400 text-xs hover:text-gold transition">Maybe later</button>
+  </div>
+</div>
+
 <!-- Review success toast -->
 <div id="review-toast" role="status" aria-live="polite" class="fixed bottom-24 left-1/2 z-[120] w-[calc(100%-2rem)] max-w-sm -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none transition duration-300">
   <div class="flex items-center gap-3 bg-night-card/90 backdrop-blur-xl border border-emerald-400/40 rounded-2xl shadow-2xl shadow-black/50 px-4 py-3">
@@ -3368,6 +3388,7 @@
 
       const card = buildReviewCard(name, reviewRating, category, comment);
       reviewGrid.prepend(card);
+      markReviewPrompt('done');
       lucide.createIcons();
 
       closeModal('modal-review');
@@ -3380,6 +3401,82 @@
       clearTimeout(reviewToastTimer);
       reviewToast.classList.remove('opacity-0', 'translate-y-4');
       reviewToastTimer = setTimeout(() => reviewToast.classList.add('opacity-0', 'translate-y-4'), 3500);
+    });
+  }
+
+  // ---------- Timed "Rate your experience" prompt ----------
+  // Shows after 60s of *visible* browsing time. Never shown again after a review is submitted;
+  // "Maybe later" / close snoozes it for 7 days. Stored per-browser only (localStorage).
+  const REVIEW_PROMPT_DELAY_S = 60;
+  const REVIEW_PROMPT_SNOOZE_MS = 7 * 24 * 60 * 60 * 1000;
+  const REVIEW_PROMPT_KEY = 'sbc-review-prompt';
+  const reviewPrompt = document.getElementById('review-prompt');
+  const PROMPT_HIDDEN = ['opacity-0', 'translate-y-6', 'pointer-events-none'];
+
+  function readReviewPrompt() {
+    try { return JSON.parse(localStorage.getItem(REVIEW_PROMPT_KEY) || 'null'); } catch (e) { return null; }
+  }
+  function markReviewPrompt(status) {
+    try { localStorage.setItem(REVIEW_PROMPT_KEY, JSON.stringify({ status, at: Date.now() })); } catch (e) {}
+  }
+  function reviewPromptAllowed() {
+    const saved = readReviewPrompt();
+    if (!saved) return true;
+    if (saved.status === 'done') return false;
+    return Date.now() - saved.at > REVIEW_PROMPT_SNOOZE_MS;
+  }
+  function anyModalOpen() {
+    return Array.from(document.querySelectorAll('.modal-overlay')).some(m => !m.classList.contains('hidden'));
+  }
+  function showReviewPrompt() {
+    reviewPrompt.classList.remove(...PROMPT_HIDDEN);
+    reviewPrompt.setAttribute('aria-hidden', 'false');
+  }
+  function hideReviewPrompt() {
+    reviewPrompt.classList.add(...PROMPT_HIDDEN);
+    reviewPrompt.setAttribute('aria-hidden', 'true');
+  }
+
+  if (reviewPrompt && reviewPromptAllowed()) {
+    let visibleSeconds = 0;
+    const promptTimer = setInterval(() => {
+      if (document.visibilityState !== 'visible') return;
+      visibleSeconds++;
+      // Wait politely if the visitor is busy in a modal (booking, menu, video...)
+      if (visibleSeconds >= REVIEW_PROMPT_DELAY_S && !anyModalOpen()) {
+        clearInterval(promptTimer);
+        if (reviewPromptAllowed()) showReviewPrompt(); // re-check: they may have reviewed meanwhile
+      }
+    }, 1000);
+
+    const promptStars = Array.from(reviewPrompt.querySelectorAll('.review-prompt-star'));
+    const paintPromptStars = (value) => promptStars.forEach(btn => {
+      const on = Number(btn.getAttribute('data-prompt-rating')) <= value;
+      btn.classList.toggle('text-gold', on);
+      btn.classList.toggle('text-white/25', !on);
+      const svg = btn.querySelector('svg');
+      if (svg) svg.classList.toggle('fill-gold', on);
+    });
+
+    promptStars.forEach(btn => {
+      const value = Number(btn.getAttribute('data-prompt-rating'));
+      btn.addEventListener('mouseenter', () => paintPromptStars(value));
+      btn.addEventListener('mouseleave', () => paintPromptStars(0));
+      btn.addEventListener('click', () => {
+        hideReviewPrompt();
+        markReviewPrompt('snoozed'); // upgraded to 'done' once the review is actually submitted
+        openModal('modal-review');
+        setReviewRating(value);
+        const nameInput = document.getElementById('review-name');
+        if (nameInput) nameInput.focus();
+      });
+    });
+
+    const snoozeReviewPrompt = () => { hideReviewPrompt(); markReviewPrompt('snoozed'); };
+    document.getElementById('review-prompt-close').addEventListener('click', snoozeReviewPrompt);
+    document.getElementById('review-prompt-later').addEventListener('click', snoozeReviewPrompt);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && reviewPrompt.getAttribute('aria-hidden') === 'false') snoozeReviewPrompt();
     });
   }
 
