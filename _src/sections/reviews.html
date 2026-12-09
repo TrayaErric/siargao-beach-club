@@ -1,0 +1,40 @@
+<section id="reviews" class="relative py-16 sm:py-24 bg-night scroll-mt-24">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="max-w-xl mx-auto text-center mb-10">
+      <p class="text-gold font-semibold tracking-[0.3em] text-xs mb-3">{{t reviews.kicker}}GUEST REVIEWS{{/t}}</p>
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-white leading-tight mb-4">
+        {{t reviews.heading}}Guest Reviews &amp; Island Vibes{{/t}}
+      </h2>
+      <p class="text-slate-300 text-sm leading-relaxed">
+        {{t reviews.intro}}See what partygoers, VIPs, and travelers say about Siargao Beach Club.{{/t}}
+      </p>
+    </div>
+
+    <!-- Stats bar -->
+    <div class="bg-night-card/80 backdrop-blur-xl border border-white/10 rounded-2xl md:rounded-full shadow-2xl shadow-black/40 px-5 md:px-6 py-4 mb-10 flex flex-col md:flex-row items-center justify-between gap-4 max-w-3xl mx-auto">
+      <div class="flex items-center gap-4">
+        <p class="font-display font-bold text-3xl text-white leading-none whitespace-nowrap">{{t reviews.rating}}4.9{{/t}}<span class="text-slate-400 text-base font-semibold"> / 5.0</span></p>
+        <div>
+          <div class="flex items-center gap-0.5 mb-1" aria-label="4.9 out of 5 stars">
+            <i data-lucide="star" class="w-4 h-4 text-gold fill-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 text-gold fill-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 text-gold fill-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 text-gold fill-gold"></i>
+            <i data-lucide="star" class="w-4 h-4 text-gold fill-gold"></i>
+          </div>
+          <p class="text-slate-400 text-xs">Based on <span class="text-white/85 font-semibold">{{t reviews.count}}250+{{/t}}</span> {{t reviews.count-label}}Google &amp; Guest Reviews{{/t}}</p>
+        </div>
+      </div>
+      <button type="button" data-open-modal="modal-review" class="cta-neon-glow w-full md:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-amber-400 to-amber-600 text-night-deep font-semibold text-xs md:text-sm px-5 py-2.5 rounded-full hover:brightness-110 transition whitespace-nowrap">
+        <i data-lucide="pencil-line" class="w-4 h-4"></i> Leave a Review
+      </button>
+    </div>
+
+    <!-- Review cards -->
+    <div id="reviews-grid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+
+      {{render reviews}}
+
+    </div>
+  </div>
+</section>

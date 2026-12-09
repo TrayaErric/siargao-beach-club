@@ -1,0 +1,25 @@
+---
+title: Video Gallery | Siargao Beach Club
+description: Watch the Siargao Beach Club teaser and party highlights — foam parties, live DJ sets and sunset sessions in General Luna, Siargao.
+page: gallery
+---
+{{hero Video Gallery | media/gallery-banner.jpg | Foam, fire dancers and the island crowd — see what a night at SBC looks like.}}
+
+<section class="bg-black py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head text-white">
+      <h2 class="section-title">Official Teaser</h2>
+      <a href="gallery.html" class="hidden sm:inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider hover:text-gold transition">Photo Gallery <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+    </div>
+    <div class="video-feature">
+      <video class="w-full h-full object-cover" controls playsinline preload="metadata" poster="media/global-video-cover-image.jpg">
+        <source src="media/hero-video.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="section-head text-white mt-16">
+      <h2 class="section-title">Party Highlights</h2>
+    </div>
+    {{render video-grid}}
+  </div>
+</section>

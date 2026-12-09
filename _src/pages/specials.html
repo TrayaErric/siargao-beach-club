@@ -1,0 +1,72 @@
+---
+title: Specials & Promos | Siargao Beach Club
+description: Happy Hour with unlimited wings and shrimps, Foam Parties every Tuesday and Saturday, Locals Night, Midweek drink promos and Ladies Night at Siargao Beach Club.
+page: specials
+---
+{{hero Specials | media/specials-banner.jpg | Promos and party nights running every week at Siargao Beach Club.}}
+
+<section class="bg-black py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10 space-y-16 md:space-y-24">
+
+    <div id="happy-hour" class="zone-block scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/specials-happy-hour.jpg');"></div>
+      <div>
+        <p class="kicker">{{t special.happy-hour.kicker}}Promo{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t special.happy-hour.title}}Happy Hour{{/t}}</h2>
+        <div class="prose-sbc"><p>{{t special.happy-hour.body}}Unlimited Wings / Shrimps during Happy Hour — the best way to kick off the night before the Main Stage heats up.{{/t}}</p></div>
+        <a href="menus.html" class="btn-finns inline-block mt-6 text-sm px-7 py-3.5">View Menu</a>
+      </div>
+    </div>
+
+    <div id="foam-party" class="zone-block reverse scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/specials-foam-party.jpg');"></div>
+      <div>
+        <p class="kicker">{{t special.foam-party.kicker}}Tuesday &amp; Saturday{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t special.foam-party.title}}Foam Party{{/t}}</h2>
+        <div class="prose-sbc"><p>{{t special.foam-party.body}}Foam Showers at 11:00PM every Tuesday and Saturday. Bring your crew, get soaked and dance until late.{{/t}}</p></div>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <button type="button" class="book-event-btn btn-finns text-sm px-7 py-3.5" data-event="Tuesday — {{raw event.tuesday.title}}">Book Tuesday</button>
+          <button type="button" class="book-event-btn btn-finns-alt text-sm px-7 py-3.5" data-event="Saturday — {{raw event.saturday.title}}">Book Saturday</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="locals-night" class="zone-block scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/specials-locals-night.jpg');"></div>
+      <div>
+        <p class="kicker">{{t special.locals-night.kicker}}Every Monday{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t special.locals-night.title}}Locals Night{{/t}}</h2>
+        <div class="prose-sbc"><p>{{t special.locals-night.body}}Free Entrance for Siargao-nons. Our thank-you to the island community that keeps the vibe alive.{{/t}}</p></div>
+        <button type="button" class="book-event-btn btn-finns mt-6 text-sm px-7 py-3.5" data-event="Monday — {{raw event.monday.title}}">Book Now</button>
+      </div>
+    </div>
+
+    <div id="midweek" class="zone-block reverse scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/specials-midweek.jpg');"></div>
+      <div>
+        <p class="kicker">{{t special.midweek.kicker}}Every Wednesday{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t special.midweek.title}}Midweek{{/t}}</h2>
+        <div class="prose-sbc"><p>{{t special.midweek.body}}Drink Promos All Night — the perfect excuse to break up the week.{{/t}}</p></div>
+        <button type="button" class="book-event-btn btn-finns mt-6 text-sm px-7 py-3.5" data-event="Wednesday — {{raw event.wednesday.title}}">Book Now</button>
+      </div>
+    </div>
+
+    <div id="ladies-night" class="zone-block scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/specials-ladies-night.jpg');"></div>
+      <div>
+        <p class="kicker">{{t special.ladies-night.kicker}}Every Sunday{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t special.ladies-night.title}}Ladies Night{{/t}}</h2>
+        <div class="prose-sbc"><p>{{t special.ladies-night.body}}Free Drink for the Ladies. Close out the weekend in style.{{/t}}</p></div>
+        <button type="button" class="book-event-btn btn-finns mt-6 text-sm px-7 py-3.5" data-event="Sunday — {{raw event.sunday.title}}">Book Now</button>
+      </div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="info-tile"><i data-lucide="clock" class="w-5 h-5 text-gold shrink-0"></i><p><span class="info-tile-label">{{t hours.weekdays.days}}Sun–Thu{{/t}}</span> {{t hours.weekdays.time}}4:00 PM til 2:00 AM{{/t}}</p></div>
+      <div class="info-tile"><i data-lucide="clock" class="w-5 h-5 text-gold shrink-0"></i><p><span class="info-tile-label">{{t hours.weekend.days}}Fri–Sat{{/t}}</span> {{t hours.weekend.time}}10:00 AM til 2:00 AM{{/t}}</p></div>
+      <div class="info-tile"><i data-lucide="music" class="w-5 h-5 text-gold shrink-0"></i><p><span class="info-tile-label">{{t specials.tile.stage-label}}Main Stage{{/t}}</span> {{t specials.tile.stage-text}}Band/DJs ·{{/t}} <span class="info-tile-label">{{t specials.tile.bar-label}}Red Bar{{/t}}</span> {{t specials.tile.bar-text}}After Party{{/t}}</p></div>
+      <div class="info-tile"><i data-lucide="flame" class="w-5 h-5 text-gold shrink-0"></i><p><span class="info-tile-label">{{t specials.tile.shows-label}}Special Shows{{/t}}</span> {{t specials.tile.shows-text}}Firedancers{{/t}}</p></div>
+    </div>
+    <p class="text-center text-[11px] font-bold uppercase tracking-wider text-gold">{{t note.door-fee}}Door Fee Applies{{/t}}</p>
+  </div>
+</section>

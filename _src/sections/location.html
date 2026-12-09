@@ -1,0 +1,76 @@
+<section id="location" class="relative py-16 sm:py-24 bg-night scroll-mt-24">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="max-w-xl mx-auto text-center mb-12">
+      <p class="text-gold font-semibold tracking-[0.3em] text-xs mb-3">{{t location.kicker}}VISIT US{{/t}}</p>
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-white leading-tight mb-4">
+        {{t location.heading}}Find Us in Paradise{{/t}}
+      </h2>
+      <p class="text-slate-300 text-sm leading-relaxed">
+        {{t location.intro}}Right at Cloud 9, Siargao — easy to find, impossible to forget.{{/t}}
+      </p>
+    </div>
+
+    <div class="bg-night-card/80 backdrop-blur-md border border-gold/20 rounded-2xl shadow-2xl overflow-hidden">
+      <div class="grid lg:grid-cols-5">
+
+        <div class="lg:col-span-3 relative aspect-[4/3] sm:aspect-video lg:aspect-auto lg:min-h-[420px] bg-night-deep overflow-hidden">
+          <!-- Dark-mode look: invert + hue-rotate keeps water blue-ish and land dark without needing a Maps API key -->
+          <iframe
+            src="https://www.google.com/maps?q={{setq map.query}}&output=embed"
+            class="map-dark absolute inset-0 w-full h-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Siargao Beach Club Location Map">
+          </iframe>
+          <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-night-deep/80 via-transparent to-night-deep/20"></div>
+
+          <!-- Floating map card -->
+          <div class="absolute left-3 right-3 bottom-3 sm:left-4 sm:right-auto sm:bottom-4 sm:max-w-xs bg-night-card/85 backdrop-blur-xl border border-gold/30 rounded-2xl shadow-2xl shadow-black/60 p-4">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="relative w-10 h-10 rounded-full bg-gold/15 border border-gold/40 flex items-center justify-center shrink-0">
+                <span class="absolute inset-0 rounded-full bg-gold/20 animate-ping"></span>
+                <i data-lucide="map-pin" class="relative w-5 h-5 text-gold"></i>
+              </span>
+              <div class="min-w-0">
+                <p class="text-white font-semibold text-sm truncate">Siargao Beach Club</p>
+                <p class="text-slate-400 text-xs truncate">{{t location.map-label}}Cloud 9 · General Luna, Siargao{{/t}}</p>
+              </div>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query={{setq map.query}}"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 bg-white/5 border border-gold/40 text-gold font-semibold text-xs px-4 py-2.5 rounded-full hover:bg-gold hover:text-night-deep transition">
+              Open in Google Maps <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 p-6 md:p-8 flex flex-col justify-center">
+          <div class="flex items-start gap-3 mb-5">
+            <i data-lucide="map-pin" class="w-5 h-5 text-gold mt-0.5 shrink-0"></i>
+            <div>
+              <p class="text-white font-semibold text-sm mb-1">Siargao Beach Club</p>
+              <p class="text-slate-300 text-sm leading-relaxed">{{t contact.address-line}}Tourism Road, Purok 3, General Luna, Surigao del Norte, Philippines, 8419{{/t}}</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 mb-5">
+            <span class="text-lg leading-none shrink-0">🛺</span>
+            <p class="text-slate-300 text-sm leading-relaxed">{{t contact.directions}}~5 mins from Cloud 9 via Tuk-Tuk along Tourism Road.{{/t}}</p>
+          </div>
+
+          <div class="flex items-start gap-3 mb-7">
+            <i data-lucide="clock" class="w-5 h-5 text-gold mt-0.5 shrink-0"></i>
+            <p class="text-slate-300 text-sm leading-relaxed">{{render hours-summary}}</p>
+          </div>
+
+          <a href="https://www.google.com/maps/dir/?api=1&destination={{setq map.query}}"
+             target="_blank" rel="noopener noreferrer"
+             class="cta-neon-glow inline-flex items-center justify-center gap-2 bg-gradient-to-r from-amber-400 to-amber-600 text-night-deep font-semibold text-sm px-6 py-3 rounded-full hover:brightness-110 transition w-fit">
+            Get Directions <i data-lucide="navigation" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>

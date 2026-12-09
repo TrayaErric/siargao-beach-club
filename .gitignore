@@ -1,1 +1,11 @@
 .vercel
+
+# Admin: local database credentials + legacy file-based auth (never commit)
+config/config.local.php
+data/auth.json
+data/login-attempts.json
+data/*.tmp
+media/*.tmp
+media/uploads/*
+!media/uploads/.gitkeep
+.env*

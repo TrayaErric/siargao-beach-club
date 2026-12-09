@@ -1,0 +1,103 @@
+<!-- ================= FOOTER ================= -->
+<footer id="contact" class="scroll-mt-24">
+
+  <!-- Contact Us + map -->
+  <div class="bg-[#f4f4f2] text-black">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 py-14 md:py-20 grid lg:grid-cols-2 gap-10 items-center">
+      <div class="lg:pl-10">
+        <h2 class="section-title text-black">Contact Us</h2>
+        <p class="mt-5 text-black/70 text-base leading-relaxed">
+          {{t contact.address}}Tourism Road, Purok 3, General Luna,<br>Surigao del Norte, Philippines, 8419{{/t}}
+        </p>
+        <p class="mt-2 text-black/50 text-sm">{{t contact.directions}}~5 mins from Cloud 9 via Tuk-Tuk along Tourism Road.{{/t}}</p>
+        <div class="mt-6 flex items-center gap-3">
+          <a href="mailto:{{raw contact.email}}" aria-label="Email" class="contact-icon"><i data-lucide="mail" class="w-5 h-5"></i></a>
+          <a href="tel:{{tel contact.phone}}" aria-label="Call 0915 808 5135" class="contact-icon"><i data-lucide="phone" class="w-5 h-5"></i></a>
+          <a href="https://wa.me/{{set contact.whatsapp}}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="contact-icon">
+            <svg viewBox="0 0 32 32" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.23.62 4.35 1.7 6.16L3 29l7.98-2.63a12.9 12.9 0 0 0 5.04 1.02h.01c6.62 0 12.02-5.4 12.02-12.02C28.05 8.4 22.65 3 16.02 3Zm0 21.98h-.01a10 10 0 0 1-5.1-1.4l-.36-.21-4.73 1.56 1.58-4.6-.24-.38a9.9 9.9 0 0 1-1.53-5.33c0-5.5 4.48-9.97 9.99-9.97 2.67 0 5.18 1.04 7.06 2.93a9.9 9.9 0 0 1 2.92 7.05c0 5.51-4.48 9.35-9.58 9.35Z"/></svg>
+          </a>
+          <a href="location.html" aria-label="Directions" class="contact-icon"><i data-lucide="map-pin" class="w-5 h-5"></i></a>
+        </div>
+        <ul class="mt-6 space-y-1.5 text-sm text-black/70">
+          <li><a href="tel:{{tel contact.phone}}" class="hover:underline">{{t contact.phone}}0915 808 5135{{/t}}</a></li>
+          <li><a href="mailto:{{raw contact.email}}" class="hover:underline">{{t contact.email}}siargaobeachclub@gmail.com{{/t}}</a></li>
+        </ul>
+      </div>
+      <div class="relative aspect-[4/3] lg:aspect-[16/10] w-full overflow-hidden rounded-md bg-black/10">
+        <iframe
+          src="https://www.google.com/maps?q={{setq map.query}}&output=embed"
+          class="absolute inset-0 w-full h-full border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Siargao Beach Club Location Map">
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Brand + newsletter -->
+  <div class="bg-black border-t border-white/10">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 py-12 grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="media/logo.png" alt="Siargao Beach Club Logo" class="w-16 h-16 rounded-full object-cover">
+          <div class="leading-none">
+            <p class="font-display font-black text-lg uppercase text-white">Siargao</p>
+            <p class="text-[10px] font-bold tracking-[0.35em] text-white/60 mt-1">BEACH CLUB</p>
+          </div>
+        </a>
+        <p class="mt-4 text-white/50 text-sm max-w-sm">{{t footer.tagline}}The island's ultimate party destination — where music, beach, and freedom come together.{{/t}}</p>
+        <p class="mt-2 text-white/35 text-[11px] font-bold uppercase tracking-wider">{{t footer.services}}Outdoor seating • Dine-in • Takeout • VIP Reservations{{/t}}</p>
+      </div>
+      <div class="lg:justify-self-end w-full max-w-md">
+        <p class="text-white font-bold text-lg leading-snug">{{t footer.newsletter}}Join our mailing list for updates on our parties and promos.{{/t}}</p>
+        <form id="subscribe-form" novalidate class="mt-4 flex items-stretch bg-white overflow-hidden ring-2 ring-transparent transition rounded-sm">
+          <input type="email" id="subscribe-email" required aria-label="Email address" placeholder="Enter your email address" class="flex-1 min-w-0 px-4 py-3 text-sm text-black placeholder-gray-500 outline-none">
+          <button type="submit" id="subscribe-btn" class="shrink-0 bg-gradient-to-r from-gold-light to-gold text-night-deep font-black uppercase tracking-wider text-xs px-6 py-3 transition whitespace-nowrap">Join Now</button>
+        </form>
+        <label class="mt-3 flex items-start gap-2.5 text-xs text-white/60 leading-relaxed cursor-pointer">
+          <input type="checkbox" id="subscribe-consent" value="1" class="mt-0.5 w-4 h-4 shrink-0 accent-[#F6C445] cursor-pointer">
+          <span>I agree to receive Siargao Beach Club updates by email and to the <button type="button" data-open-modal="modal-privacy" class="underline hover:text-gold">Privacy Policy</button>. You can unsubscribe at any time.</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Legal links -->
+    <nav aria-label="Legal" class="max-w-[1440px] mx-auto px-5 md:px-10 py-5 border-t border-white/10 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm text-white/70">
+      <a href="faq.html" class="hover:text-gold transition">FAQ</a>
+      <a href="faq.html" class="hover:text-gold transition">House Rules</a>
+      <button type="button" data-open-modal="modal-vip-terms" class="hover:text-gold transition">VIP Terms</button>
+      <a href="privacy-policy.html" class="hover:text-gold transition">Privacy Policy</a>
+      <a href="terms.html" class="hover:text-gold transition">Terms &amp; Conditions</a>
+      <a href="location.html" class="hover:text-gold transition">Location</a>
+      <a href="guides.html" class="hover:text-gold transition">Visitor Guide</a>
+    </nav>
+
+    <!-- Copyright + socials -->
+    <div class="max-w-[1440px] mx-auto px-5 md:px-10 py-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-5">
+      <p class="text-white/45 text-xs text-center md:text-left">
+        Copyright © <span id="footer-year">2026</span> Siargao Beach Club. All Rights Reserved.
+        <span class="text-white/20 mx-1">·</span>
+        <span class="text-white/30">Designed &amp; Developed by IAO DEVS</span>
+      </p>
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/{{set contact.whatsapp}}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="footer-social">
+          <svg viewBox="0 0 32 32" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.23.62 4.35 1.7 6.16L3 29l7.98-2.63a12.9 12.9 0 0 0 5.04 1.02h.01c6.62 0 12.02-5.4 12.02-12.02C28.05 8.4 22.65 3 16.02 3Z"/></svg>
+        </a>
+        <a href="{{set social.facebook}}" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="footer-social">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4" aria-hidden="true"><path d="M22 12.07C22 6.48 17.52 2 12 2S2 6.48 2 12.07c0 5.02 3.66 9.18 8.44 9.93v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.9h-2.34V22c4.78-.75 8.44-4.91 8.44-9.93z"/></svg>
+        </a>
+        <a href="{{set social.instagram}}" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-social">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="{{set social.tiktok}}" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="footer-social">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4" aria-hidden="true"><path d="M16.6 5.82c-.7-.77-1.13-1.76-1.22-2.82h-3.05v13.14c0 1.5-1.22 2.72-2.72 2.72a2.72 2.72 0 0 1-2.72-2.72 2.72 2.72 0 0 1 2.72-2.72c.28 0 .55.04.8.12v-3.1a5.8 5.8 0 0 0-.8-.06A5.78 5.78 0 0 0 3.83 16.1a5.78 5.78 0 0 0 5.78 5.78 5.78 5.78 0 0 0 5.78-5.78V8.97a8.9 8.9 0 0 0 5.2 1.67V7.6a5.86 5.86 0 0 1-4-1.78z"/></svg>
+        </a>
+        <a href="{{set social.youtube}}" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="footer-social">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4" aria-hidden="true"><path d="M23.498 6.186a2.994 2.994 0 0 0-2.107-2.117C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.391.569A2.994 2.994 0 0 0 .502 6.186 31.26 31.26 0 0 0 0 12a31.26 31.26 0 0 0 .502 5.814 2.994 2.994 0 0 0 2.107 2.117C4.495 20.5 12 20.5 12 20.5s7.505 0 9.391-.569a2.994 2.994 0 0 0 2.107-2.117A31.26 31.26 0 0 0 24 12a31.26 31.26 0 0 0-.502-5.814zM9.75 15.5v-7l6.5 3.5-6.5 3.5z"/></svg>
+        </a>
+        <a href="#top" id="back-to-top" aria-label="Back to top" class="footer-social"><i data-lucide="arrow-up" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>

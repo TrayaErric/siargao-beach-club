@@ -1,0 +1,117 @@
+<!-- ================= HEADER ================= -->
+<header id="site-header" data-top class="fixed top-0 left-0 w-full z-50 bg-black border-b border-white/10">
+  <div class="max-w-[1440px] mx-auto flex items-center justify-between gap-6 px-5 md:px-10 h-[76px]">
+    <!-- Logo -->
+    <a href="index.html" class="flex items-center gap-3 shrink-0" aria-label="Siargao Beach Club home">
+      <img src="media/logo.png" alt="Siargao Beach Club Logo" class="w-12 h-12 rounded-full object-cover">
+      <div class="hidden sm:block leading-none">
+        <p class="font-display font-black text-base uppercase text-white">Siargao</p>
+        <p class="text-[9px] font-bold tracking-[0.35em] text-white/60 mt-1">BEACH CLUB</p>
+      </div>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden lg:flex items-center gap-9 text-[15px] font-semibold" aria-label="Main">
+      <a href="menus.html" data-nav="menus" class="nav-link">Food &amp; Drink Menus</a>
+      <a href="private-bookings.html" data-nav="private-bookings" class="nav-link">Private Bookings</a>
+      <a href="specials.html" data-nav="specials" class="nav-link">Specials</a>
+      <a href="upcoming-events.html" data-nav="upcoming-events" class="nav-link">Upcoming Events</a>
+    </nav>
+
+    <!-- Actions -->
+    <div class="flex items-center gap-3">
+      <span class="hidden lg:block w-px h-8 bg-white/15 mr-2"></span>
+      <button type="button" data-open-modal="modal-booking" class="btn-finns hidden md:inline-block text-[13px] px-5 py-3">
+        Book VIP Table
+      </button>
+      <button type="button" data-open-modal="modal-video" class="btn-finns-alt hidden md:inline-block text-[13px] px-5 py-3">
+        Watch Our Vibe
+      </button>
+      <button id="menu-btn" type="button" aria-label="Open full menu" class="ml-2 text-white hover:text-gold transition">
+        <i data-lucide="menu" class="w-8 h-8"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Full-site menu (off-canvas, all screen sizes) -->
+  <div id="mobile-menu" class="fixed inset-0 z-[95] hidden">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" data-mobile-menu-close></div>
+    <div class="mobile-drawer absolute top-0 right-0 h-full w-full max-w-5xl bg-black border-l border-white/10 shadow-2xl translate-x-full transition-transform duration-300 ease-out flex flex-col overflow-y-auto">
+      <div class="flex items-center justify-between px-6 md:px-10 h-[76px] border-b border-white/10 shrink-0">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="media/logo.png" alt="Siargao Beach Club Logo" class="w-10 h-10 rounded-full object-cover">
+          <span class="font-display font-black text-sm uppercase text-white">Siargao Beach Club</span>
+        </a>
+        <button type="button" aria-label="Close menu" data-mobile-menu-close class="w-10 h-10 flex items-center justify-center text-white hover:text-gold transition">
+          <i data-lucide="x" class="w-7 h-7"></i>
+        </button>
+      </div>
+
+      <nav class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10 px-6 md:px-10 py-10" aria-label="Full site">
+        <div>
+          <a href="venue.html" data-nav="venue" class="menu-group-title">The Venue</a>
+          <ul class="menu-group-links">
+            <li><a href="venue.html#main-stage">Main Stage</a></li>
+            <li><a href="venue.html#red-bar">Red Bar After Party</a></li>
+            <li><a href="venue.html#beachfront-lounge">Beachfront Lounge</a></li>
+            <li><a href="venue.html#dj-booth-vip">DJ Booth VIP</a></li>
+            <li><a href="venue.html#stage-front">Stage Front</a></li>
+            <li><a href="venue.html#venue-map">Venue Map</a></li>
+          </ul>
+        </div>
+        <div>
+          <a href="menus.html" data-nav="menus" class="menu-group-title">Food &amp; Drinks Menus</a>
+          <ul class="menu-group-links">
+            <li><a href="menus.html">Champagnes &amp; Spirits</a></li>
+            <li><a href="menus.html">Signature Cocktails</a></li>
+            <li><a href="menus.html">Island Eats</a></li>
+            <li><a href="specials.html#happy-hour">Happy Hour</a></li>
+          </ul>
+        </div>
+        <div>
+          <a href="upcoming-events.html" data-nav="upcoming-events" class="menu-group-title">Entertainment</a>
+          <ul class="menu-group-links">
+            <li><a href="upcoming-events.html">Upcoming Events</a></li>
+            <li><a href="resident-djs.html">Resident DJs &amp; Live Acts</a></li>
+            <li><a href="specials.html#foam-party">Foam Party</a></li>
+            <li><a href="specials.html#locals-night">Locals Night</a></li>
+            <li><a href="specials.html#ladies-night">Ladies Night</a></li>
+          </ul>
+        </div>
+        <div>
+          <a href="private-bookings.html" data-nav="private-bookings" class="menu-group-title">Private Bookings</a>
+          <ul class="menu-group-links">
+            <li><a href="private-bookings.html">VIP Tables</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="private-bookings.html#vip-zones">VIP Zones</a></li>
+            <li><button type="button" data-open-modal="modal-vip-terms">VIP Table Terms</button></li>
+          </ul>
+        </div>
+        <div>
+          <a href="gallery.html" data-nav="gallery" class="menu-group-title">Media</a>
+          <ul class="menu-group-links">
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="video-gallery.html">Video Gallery</a></li>
+            <li><a href="reviews.html">Guest Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <a href="guides.html" data-nav="guides" class="menu-group-title">Visitor Guide</a>
+          <ul class="menu-group-links">
+            <li><a href="location.html">Location</a></li>
+            <li><a href="guides.html">Siargao Guides</a></li>
+            <li><a href="faq.html">FAQ &amp; House Rules</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="mt-auto px-6 md:px-10 py-6 border-t border-white/10 flex flex-col sm:flex-row gap-3">
+        <button type="button" data-open-modal="modal-booking" class="btn-finns text-sm px-6 py-3.5">Book VIP Table</button>
+        <a href="menus.html" class="btn-finns-alt text-center text-sm px-6 py-3.5">Food &amp; Drink Menus</a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="h-[76px]" aria-hidden="true"></div>

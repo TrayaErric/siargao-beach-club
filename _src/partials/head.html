@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{title}}</title>
+
+<!-- Content-Security-Policy: allow only the trusted sources this page actually loads.
+     'unsafe-inline'/'unsafe-eval' on script-src are required because this site uses the
+     Tailwind Play CDN (in-browser JIT compiler) plus inline onclick/onerror handlers;
+     'unsafe-inline' on style-src is required for Tailwind's injected <style> tag and the
+     inline background-image styles.
+     Note: 'frame-ancestors' is intentionally omitted here — the CSP spec ignores it when
+     delivered via <meta>; it's enforced instead as a real HTTP header in vercel.json
+     (alongside X-Frame-Options: DENY). -->
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://unpkg.com https://va.vercel-scripts.com;
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src 'self' https://fonts.gstatic.com;
+  img-src 'self' data:;
+  media-src 'self';
+  frame-src https://www.google.com;
+  connect-src 'self' https://api.open-meteo.com https://unpkg.com https://vitals.vercel-insights.com;
+  object-src 'none';
+  base-uri 'self';
+  form-action 'self';
+">
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="{{description}}">
+<meta name="keywords" content="Siargao Beach Club, Siargao nightlife, Cloud 9 Siargao, beach club Philippines, Siargao party, beach bar Siargao, live music Siargao, fire show Siargao">
+<meta name="author" content="Siargao Beach Club">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.siargaobeachclub.ph/{{path}}">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Siargao Beach Club">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:image" content="media/home-video-cover-image.jpg">
+<meta property="og:url" content="https://www.siargaobeachclub.ph/{{path}}">
+<meta property="og:locale" content="en_PH">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{title}}">
+<meta name="twitter:description" content="{{description}}">
+<meta name="twitter:image" content="media/home-video-cover-image.jpg">
+
+<!-- Favicon -->
+<link rel="shortcut icon" type="image/png" href="media/logo.png">
+<link rel="icon" type="image/png" href="media/logo.png">
+<link rel="apple-touch-icon" href="media/logo.png">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800;125,900&family=Noto+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/js/tailwind.config.js"></script>
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+<link rel="stylesheet" href="assets/css/site.css">
+</head>

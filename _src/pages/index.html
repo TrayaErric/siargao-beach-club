@@ -1,0 +1,205 @@
+---
+title: Siargao Beach Club | Your Night in Siargao Starts Here
+description: Siargao Beach Club is the island's ultimate nightlife destination in Cloud 9, Siargao — live DJs, fire shows, beachfront cocktails, and unforgettable island parties every night.
+page: home
+---
+<!-- ================= HERO VIDEO ================= -->
+<section id="home" class="relative bg-black">
+  <video class="block w-full aspect-video lg:aspect-auto lg:h-[calc(100vh-76px)] lg:min-h-[520px] lg:max-h-[860px] object-cover bg-black" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="media/home-video-cover-image.jpg" aria-label="Siargao Beach Club party highlights">
+    <source src="media/hero-video.mp4" type="video/mp4">
+  </video>
+  {{render hero-audio-toggle}}
+</section>
+
+<!-- ================= THE VENUE ================= -->
+<section id="venue" class="section-light py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head">
+      <h2 class="section-title">{{t home.venue.title}}The Venue{{/t}}</h2>
+      <a href="venue.html" class="hidden sm:inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider hover:text-gold-dark transition">Explore the Venue <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+    </div>
+    <div class="h-carousel lg:grid-flow-row lg:grid-cols-6 lg:overflow-visible">
+      <a href="venue.html#main-stage" class="venue-card w-[42vw] sm:w-[30vw] lg:w-auto">
+        <div class="venue-card-img" style="background-image:url('media/home-sbc-main-stage.jpg');"></div>
+        <span class="venue-card-title pr-8">{{t home.venue.main-stage}}SBC<br>Main Stage{{/t}}</span>
+        <i data-lucide="arrow-up-right" class="venue-card-arrow w-5 h-5"></i>
+      </a>
+      <a href="venue.html#red-bar" class="venue-card w-[42vw] sm:w-[30vw] lg:w-auto">
+        <div class="venue-card-img" style="background-image:url('media/home-red-bar-after-party.jpg');"></div>
+        <span class="venue-card-title pr-8">{{t home.venue.red-bar}}Red Bar<br>After Party{{/t}}</span>
+        <i data-lucide="arrow-up-right" class="venue-card-arrow w-5 h-5"></i>
+      </a>
+      <a href="venue.html#beachfront-lounge" class="venue-card w-[42vw] sm:w-[30vw] lg:w-auto">
+        <div class="venue-card-img" style="background-image:url('media/home-beachfront-lounge.jpg');"></div>
+        <span class="venue-card-title pr-8">{{t home.venue.beachfront-lounge}}Beachfront<br>Lounge{{/t}}</span>
+        <i data-lucide="arrow-up-right" class="venue-card-arrow w-5 h-5"></i>
+      </a>
+      <a href="private-bookings.html" class="venue-card w-[42vw] sm:w-[30vw] lg:w-auto">
+        <div class="venue-card-img" style="background-image:url('media/home-vip-tables.jpg');"></div>
+        <span class="venue-card-title pr-8">{{t home.venue.vip-tables}}VIP<br>Tables{{/t}}</span>
+        <i data-lucide="arrow-up-right" class="venue-card-arrow w-5 h-5"></i>
+      </a>
+      <a href="specials.html#foam-party" class="venue-card w-[42vw] sm:w-[30vw] lg:w-auto">
+        <div class="venue-card-img" style="background-image:url('media/home-foam-parties.jpg');"></div>
+        <span class="venue-card-title pr-8">{{t home.venue.foam-parties}}Foam<br>Parties{{/t}}</span>
+        <i data-lucide="arrow-up-right" class="venue-card-arrow w-5 h-5"></i>
+      </a>
+      <a href="menus.html" class="venue-card w-[42vw] sm:w-[30vw] lg:w-auto">
+        <div class="venue-card-img" style="background-image:url('media/home-food-and-drinks.jpg');"></div>
+        <span class="venue-card-title pr-8">{{t home.venue.food-drinks}}Food &amp;<br>Drinks{{/t}}</span>
+        <i data-lucide="arrow-up-right" class="venue-card-arrow w-5 h-5"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WELCOME ================= -->
+<section id="about" class="grid lg:grid-cols-2 bg-gold text-black">
+  <div class="px-6 md:px-14 py-14 md:py-20 flex flex-col justify-center">
+    <h2 class="font-display font-black uppercase leading-[0.95] text-3xl sm:text-5xl">{{t home.welcome.heading}}Welcome to SBC{{/t}}</h2>
+    <p class="mt-2 font-display font-black uppercase text-lg sm:text-2xl text-black/80">{{t home.welcome.subheading}}The Island's Ultimate Party Destination{{/t}}</p>
+    <p class="mt-6 text-black/80 text-base leading-relaxed max-w-xl">
+      {{t home.welcome.text}}For live DJs, fire shows, beachfront cocktails and unforgettable island parties every night —
+      Siargao Beach Club is where music, beach, and freedom collide on Tourism Road, General Luna.{{/t}}
+    </p>
+    <div class="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm sm:text-base">
+      <span class="welcome-icon"><i data-lucide="waves" class="w-6 h-6"></i> {{t home.welcome.badge1}}Beachfront{{/t}}</span>
+      <span class="welcome-icon"><i data-lucide="id-card" class="w-6 h-6"></i> {{t home.welcome.badge2}}18+ After 8PM{{/t}}</span>
+    </div>
+    <div id="operating-status-badge" class="mt-6 w-fit flex items-center gap-2 bg-black text-white px-4 py-2.5 text-sm font-black uppercase tracking-wide" role="status" aria-live="polite">
+      <span class="w-4 h-4 flex items-center justify-center shrink-0" aria-hidden="true">
+        <span id="operating-status-dot" class="block w-2 h-2 rounded-full bg-gold"></span>
+      </span>
+      <p>
+        <span id="operating-status-label">OPEN DAILY</span> :
+        <span id="operating-status-hours">4:00 PM – 2:00 AM</span>
+      </p>
+    </div>
+    <div class="mt-6 flex w-fit items-center gap-2 bg-black/10 px-3 py-1.5">
+      <span id="weather-badge-icon" class="text-sm leading-none">🌤️</span>
+      <p id="weather-badge-text" class="text-xs font-bold uppercase tracking-wider">Cloud 9, Siargao · 30°C</p>
+    </div>
+  </div>
+  <div class="min-h-[320px] lg:min-h-0 bg-cover bg-center" style="background-image:url('media/home-book-your-vip-table.jpg');" role="img" aria-label="Party crowd at Siargao Beach Club"></div>
+</section>
+
+<!-- ================= BOOK BANNER ================= -->
+<section class="section-white py-16 md:py-20 text-center">
+  <div class="max-w-4xl mx-auto px-5">
+    <h2 class="font-display font-black uppercase text-gold-dark leading-[0.95] text-3xl sm:text-5xl md:text-6xl">{{t home.book.heading}}Book Your VIP Table{{/t}}</h2>
+    <p class="mt-4 font-black uppercase tracking-wide text-black/70 text-sm sm:text-base">{{t home.book.text}}DJ Booth · Stage Front · Beachfront Lounge — reserve ahead for the best spots{{/t}}</p>
+    <button type="button" data-open-modal="modal-booking" class="btn-finns mt-8 text-sm px-10 py-4 !bg-black !text-white hover:!bg-gold hover:!text-black">Book Now</button>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="bg-black">
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3">
+    <a href="upcoming-events.html" class="stat-tile"><div class="stat-tile-img" style="background-image:url('media/home-party-nights-a-week.jpg');"></div><p><span class="stat-num">{{t home.stats.1-number}}7{{/t}}</span><span class="stat-label">{{t home.stats.1-label}}Party Nights a Week{{/t}}</span></p></a>
+    <a href="venue.html" class="stat-tile"><div class="stat-tile-img" style="background-image:url('media/home-stages.jpg');"></div><p><span class="stat-num">{{t home.stats.2-number}}2{{/t}}</span><span class="stat-label">{{t home.stats.2-label}}Stages{{/t}}</span></p></a>
+    <a href="private-bookings.html#vip-zones" class="stat-tile"><div class="stat-tile-img" style="background-image:url('media/home-vip-zones.jpg');"></div><p><span class="stat-num">{{t home.stats.3-number}}3{{/t}}</span><span class="stat-label">{{t home.stats.3-label}}VIP Zones{{/t}}</span></p></a>
+    <a href="specials.html#foam-party" class="stat-tile"><div class="stat-tile-img" style="background-image:url('media/home-foam-parties-weekly.jpg');"></div><p><span class="stat-num">{{t home.stats.4-number}}2{{/t}}</span><span class="stat-label">{{t home.stats.4-label}}Foam Parties Weekly{{/t}}</span></p></a>
+    <a href="resident-djs.html" class="stat-tile"><div class="stat-tile-img" style="background-image:url('media/home-resident-djs-and-acts.jpg');"></div><p><span class="stat-num">{{t home.stats.5-number}}8{{/t}}</span><span class="stat-label">{{t home.stats.5-label}}Resident DJs &amp; Acts{{/t}}</span></p></a>
+    <a href="resident-djs.html" class="stat-tile"><div class="stat-tile-img" style="background-image:url('media/home-bands-and-firedancers.jpg');"></div><p><span class="stat-num">{{t home.stats.6-number}}LIVE{{/t}}</span><span class="stat-label">{{t home.stats.6-label}}Bands &amp; Firedancers{{/t}}</span></p></a>
+  </div>
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10 py-12 grid sm:grid-cols-3 gap-y-3 gap-x-10 text-white/80 text-sm">
+    <ul class="space-y-3 list-disc list-inside marker:text-gold"><li>{{t home.amenities.1}}Main Stage (Band / DJs){{/t}}</li><li>{{t home.amenities.2}}Red Bar After Party{{/t}}</li><li>{{t home.amenities.3}}Beachfront Lounge{{/t}}</li><li>{{t home.amenities.4}}DJ Booth VIP{{/t}}</li></ul>
+    <ul class="space-y-3 list-disc list-inside marker:text-gold"><li>{{t home.amenities.5}}Happy Hour{{/t}}</li><li>{{t home.amenities.6}}Unlimited Wings / Shrimps{{/t}}</li><li>{{t home.amenities.7}}Foam Showers{{/t}}</li><li>{{t home.amenities.8}}Firedancers{{/t}}</li></ul>
+    <ul class="space-y-3 list-disc list-inside marker:text-gold"><li>{{t home.amenities.9}}Outdoor Seating{{/t}}</li><li>{{t home.amenities.10}}Dine-in &amp; Takeout{{/t}}</li><li>{{t home.amenities.11}}VIP Reservations{{/t}}</li><li>{{t home.amenities.12}}And More!{{/t}}</li></ul>
+  </div>
+</section>
+
+<!-- ================= SPECIALS ================= -->
+<section id="specials" class="section-light py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head">
+      <h2 class="section-title">{{t home.specials.title}}Specials{{/t}}</h2>
+      <div class="flex items-center gap-2">
+        <button type="button" class="carousel-arrow" data-carousel-prev="specials-track" aria-label="Previous special"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+        <button type="button" class="carousel-arrow" data-carousel-next="specials-track" aria-label="Next special"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div id="specials-track" class="h-carousel">
+      <a href="specials.html#happy-hour" class="special-card">
+        <div class="special-card-img" style="background-image:url('media/home-happy-hour.jpg');"></div>
+        <div class="special-card-body"><p class="special-card-kicker">{{t special.happy-hour.kicker}}Promo{{/t}}</p><h3 class="special-card-title">{{t special.happy-hour.title}}Happy Hour{{/t}}</h3><p class="special-card-text">{{t special.happy-hour.short}}Unlimited Wings / Shrimps{{/t}}</p></div>
+      </a>
+      <a href="specials.html#foam-party" class="special-card">
+        <div class="special-card-img" style="background-image:url('media/home-foam-party.jpg');"></div>
+        <div class="special-card-body"><p class="special-card-kicker">{{t special.foam-party.kicker}}Tuesday &amp; Saturday{{/t}}</p><h3 class="special-card-title">{{t special.foam-party.title}}Foam Party{{/t}}</h3><p class="special-card-text">{{t special.foam-party.short}}Foam Showers 11:00PM{{/t}}</p></div>
+      </a>
+      <a href="specials.html#locals-night" class="special-card">
+        <div class="special-card-img" style="background-image:url('media/home-locals-night.jpg');"></div>
+        <div class="special-card-body"><p class="special-card-kicker">{{t special.locals-night.kicker}}Every Monday{{/t}}</p><h3 class="special-card-title">{{t special.locals-night.title}}Locals Night{{/t}}</h3><p class="special-card-text">{{t special.locals-night.short}}Free Entrance for Siargao-nons{{/t}}</p></div>
+      </a>
+      <a href="specials.html#ladies-night" class="special-card">
+        <div class="special-card-img" style="background-image:url('media/home-ladies-night.jpg');"></div>
+        <div class="special-card-body"><p class="special-card-kicker">{{t special.ladies-night.kicker}}Every Sunday{{/t}}</p><h3 class="special-card-title">{{t special.ladies-night.title}}Ladies Night{{/t}}</h3><p class="special-card-text">{{t special.ladies-night.short}}Free Drink for the Ladies{{/t}}</p></div>
+      </a>
+      <a href="specials.html#midweek" class="special-card">
+        <div class="special-card-img" style="background-image:url('media/home-midweek.jpg');"></div>
+        <div class="special-card-body"><p class="special-card-kicker">{{t special.midweek.kicker}}Every Wednesday{{/t}}</p><h3 class="special-card-title">{{t special.midweek.title}}Midweek{{/t}}</h3><p class="special-card-text">{{t special.midweek.short}}Drink Promos All Night{{/t}}</p></div>
+      </a>
+      <a href="private-bookings.html#vip-packages" class="special-card">
+        <div class="special-card-img" style="background-image:url('media/home-vip-bottle-packages.jpg');"></div>
+        <div class="special-card-body"><p class="special-card-kicker">{{t special.vip-packages.kicker}}From ₱3,500{{/t}}</p><h3 class="special-card-title">{{t special.vip-packages.title}}VIP Bottle Packages{{/t}}</h3><p class="special-card-text">{{t special.vip-packages.short}}Sunset Lounge · Champagne Showers · Island King{{/t}}</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UPCOMING EVENTS ================= -->
+<section id="events" class="bg-black py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head text-white">
+      <h2 class="section-title">{{t home.events.title}}Upcoming Events{{/t}}</h2>
+      <div class="flex items-center gap-2">
+        <button type="button" class="carousel-arrow" data-carousel-prev="events-track" aria-label="Previous event"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+        <button type="button" class="carousel-arrow" data-carousel-next="events-track" aria-label="Next event"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div id="events-track" class="h-carousel" data-event-list>
+      {{include sections/event-cards}}
+    </div>
+    <div class="mt-8 text-center">
+      <a href="upcoming-events.html" class="btn-finns-alt inline-block text-sm px-8 py-3.5">View All Events</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHO'S PLAYING (DJ lineup tonight) ================= -->
+<section id="whos-playing" class="bg-[#0d0d0d] border-t border-white/10 py-14 md:py-20 scroll-mt-24">
+  {{render dj-tonight}}
+</section>
+
+<!-- ================= ABOUT TEXT ================= -->
+<section class="section-white py-16 md:py-20">
+  <div class="max-w-5xl mx-auto px-5 text-center">
+    <h2 class="font-display font-black uppercase text-2xl md:text-3xl leading-tight">{{t home.about.heading}}Siargao Beach Club Has It All: Live DJs, Fire Shows, and a Party Every Night.{{/t}}</h2>
+    <div class="prose-sbc mt-6 text-left md:text-center">
+      <p>{{t home.about.p1}}Siargao Beach Club is the island's ultimate party destination in General Luna — seven nights a week of live bands,
+      resident DJs, firedancers and beachfront cocktails, just ~5 minutes from Cloud 9 along Tourism Road.{{/t}}</p>
+      <p>{{t home.about.p2}}Every night brings a different vibe: Locals Night on Mondays, Foam Parties every Tuesday and Saturday with foam showers at
+      11:00PM, Midweek drink promos, Retrospect club and dance classics on Thursdays, Live Sessions on Fridays and Ladies Night on Sundays.
+      When the Main Stage winds down, the Red Bar keeps the after party going.{{/t}}</p>
+      <p>{{t home.about.p3}}Reserve a VIP table at the DJ Booth, Stage Front or Beachfront Lounge, choose a bottle package, and let the island take care of the rest.{{/t}}</p>
+    </div>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="venue.html" class="inline-flex items-center gap-2 text-sm font-black uppercase tracking-wider border-b-2 border-black pb-1 hover:text-gold-dark hover:border-gold-dark transition">Read More <i data-lucide="chevron-down" class="w-4 h-4"></i></a>
+    </div>
+    <button type="button" data-open-modal="modal-booking" class="btn-finns mt-8 text-sm px-10 py-4">Book Now</button>
+  </div>
+</section>
+
+<!-- ================= GUIDES ================= -->
+<section id="guides" class="section-light py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head">
+      <h2 class="section-title">{{t home.guides.title}}Guides{{/t}}</h2>
+      <a href="guides.html" class="hidden sm:inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider hover:text-gold-dark transition">All Guides <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {{include sections/guide-tiles}}
+    </div>
+  </div>
+</section>

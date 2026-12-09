@@ -1,0 +1,3988 @@
+[
+  {
+    "key": "faq.banner.title",
+    "group": "FAQ · Page banner",
+    "label": "Title",
+    "order": 0,
+    "type": "line",
+    "default": "FAQ & House Rules",
+    "usedOn": [
+      "FAQ"
+    ],
+    "positions": {
+      "FAQ": 0
+    }
+  },
+  {
+    "key": "faq.banner.subtitle",
+    "group": "FAQ · Page banner",
+    "label": "Subtitle",
+    "order": 1,
+    "type": "line",
+    "default": "Everything you need to know before your night at SBC.",
+    "usedOn": [
+      "FAQ"
+    ],
+    "positions": {
+      "FAQ": 1
+    }
+  },
+  {
+    "key": "faq.kicker",
+    "group": "FAQ · Question kicker",
+    "label": "Small label above the title",
+    "order": 2,
+    "type": "line",
+    "default": "GOT QUESTIONS?",
+    "usedOn": [
+      "FAQ"
+    ],
+    "positions": {
+      "FAQ": 2
+    }
+  },
+  {
+    "key": "faq.heading",
+    "group": "FAQ · Question heading",
+    "label": "Heading",
+    "order": 3,
+    "type": "line",
+    "default": "Frequently Asked Questions",
+    "usedOn": [
+      "FAQ"
+    ],
+    "positions": {
+      "FAQ": 3
+    }
+  },
+  {
+    "key": "contact.address",
+    "group": "Contact Info",
+    "label": "Address",
+    "order": 4,
+    "type": "textarea",
+    "default": "Tourism Road, Purok 3, General Luna,\nSurigao del Norte, Philippines, 8419",
+    "usedOn": [
+      "All pages",
+      "Privacy Policy",
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "All pages": 0,
+      "Privacy Policy": 39,
+      "Terms & Conditions": 22
+    }
+  },
+  {
+    "key": "contact.directions",
+    "group": "Contact Info",
+    "label": "How to get here",
+    "order": 5,
+    "type": "line",
+    "default": "~5 mins from Cloud 9 via Tuk-Tuk along Tourism Road.",
+    "usedOn": [
+      "All pages",
+      "Location"
+    ],
+    "positions": {
+      "All pages": 1,
+      "Location": 7
+    }
+  },
+  {
+    "key": "contact.phone",
+    "group": "Contact Info",
+    "label": "Phone number",
+    "order": 6,
+    "type": "line",
+    "default": "0915 808 5135",
+    "usedOn": [
+      "All pages",
+      "Privacy Policy",
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "All pages": 2,
+      "Privacy Policy": 38,
+      "Terms & Conditions": 21
+    }
+  },
+  {
+    "key": "contact.email",
+    "group": "Contact Info",
+    "label": "Email",
+    "order": 7,
+    "type": "line",
+    "default": "siargaobeachclub@gmail.com",
+    "usedOn": [
+      "All pages",
+      "Privacy Policy",
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "All pages": 3,
+      "Privacy Policy": 37,
+      "Terms & Conditions": 20
+    }
+  },
+  {
+    "key": "footer.tagline",
+    "group": "Footer",
+    "label": "Tagline",
+    "order": 8,
+    "type": "line",
+    "default": "The island's ultimate party destination — where music, beach, and freedom come together.",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 4
+    }
+  },
+  {
+    "key": "footer.services",
+    "group": "Footer",
+    "label": "Services line",
+    "order": 9,
+    "type": "line",
+    "default": "Outdoor seating • Dine-in • Takeout • VIP Reservations",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 5
+    }
+  },
+  {
+    "key": "footer.newsletter",
+    "group": "Footer",
+    "label": "Newsletter text",
+    "order": 10,
+    "type": "line",
+    "default": "Join our mailing list for updates on our parties and promos.",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 6
+    }
+  },
+  {
+    "key": "privacy.intro",
+    "group": "Privacy",
+    "label": "Intro text",
+    "order": 11,
+    "type": "textarea",
+    "default": "Siargao Beach Club respects your privacy. This policy explains what information this website handles and how.",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 7
+    }
+  },
+  {
+    "key": "privacy.collect-title",
+    "group": "Privacy",
+    "label": "Collect Title",
+    "order": 12,
+    "type": "line",
+    "default": "What we collect",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 8
+    }
+  },
+  {
+    "key": "privacy.collect-text",
+    "group": "Privacy",
+    "label": "Collect Text",
+    "order": 13,
+    "type": "textarea",
+    "default": "Details you choose to enter in our booking, newsletter, and review forms — such as your name, email, phone number, party size, and preferred date.",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 9
+    }
+  },
+  {
+    "key": "privacy.use-title",
+    "group": "Privacy",
+    "label": "Use Title",
+    "order": 14,
+    "type": "line",
+    "default": "How we use it",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 10
+    }
+  },
+  {
+    "key": "privacy.use-text",
+    "group": "Privacy",
+    "label": "Use Text",
+    "order": 15,
+    "type": "textarea",
+    "default": "Only to respond to your reservation or inquiry, send updates you signed up for, and improve your experience. We never sell your personal information.",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 11
+    }
+  },
+  {
+    "key": "privacy.third-title",
+    "group": "Privacy",
+    "label": "Third Title",
+    "order": 16,
+    "type": "line",
+    "default": "Third-party services",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 12
+    }
+  },
+  {
+    "key": "privacy.third-text",
+    "group": "Privacy",
+    "label": "Third Text",
+    "order": 17,
+    "type": "textarea",
+    "default": "This site loads an embedded Google Map, a weather service for the live weather badge, and links to our Instagram, Facebook, TikTok, YouTube, and WhatsApp. Those services have their own privacy policies.",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 13
+    }
+  },
+  {
+    "key": "privacy.rights-title",
+    "group": "Privacy",
+    "label": "Rights Title",
+    "order": 18,
+    "type": "line",
+    "default": "Your rights & contact",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 14
+    }
+  },
+  {
+    "key": "privacy.rights-text",
+    "group": "Privacy",
+    "label": "Rights Text",
+    "order": 19,
+    "type": "line",
+    "default": "You may ask us to access, correct, or delete your information at any time by emailing",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 15
+    }
+  },
+  {
+    "key": "vip-terms.deposit-label",
+    "group": "VIP Terms",
+    "label": "Deposit Label",
+    "order": 20,
+    "type": "line",
+    "default": "Deposit:",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 16
+    }
+  },
+  {
+    "key": "vip-terms.deposit",
+    "group": "VIP Terms",
+    "label": "Deposit",
+    "order": 21,
+    "type": "line",
+    "default": "A 50% deposit via GCash or bank transfer confirms your date and table zone.",
+    "usedOn": [
+      "All pages",
+      "Packages",
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "All pages": 17,
+      "Packages": 11,
+      "Terms & Conditions": 6
+    }
+  },
+  {
+    "key": "vip-terms.deductible-label",
+    "group": "VIP Terms",
+    "label": "Deductible Label",
+    "order": 22,
+    "type": "line",
+    "default": "Deductible:",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 18
+    }
+  },
+  {
+    "key": "vip-terms.deductible",
+    "group": "VIP Terms",
+    "label": "Deductible",
+    "order": 23,
+    "type": "line",
+    "default": "Your deposit is fully deducted from your final bill on the night.",
+    "usedOn": [
+      "All pages",
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "All pages": 19,
+      "Terms & Conditions": 7
+    }
+  },
+  {
+    "key": "vip-terms.cancel-label",
+    "group": "VIP Terms",
+    "label": "Cancel Label",
+    "order": 24,
+    "type": "line",
+    "default": "Cancellations:",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 20
+    }
+  },
+  {
+    "key": "vip-terms.cancel",
+    "group": "VIP Terms",
+    "label": "Cancel",
+    "order": 25,
+    "type": "line",
+    "default": "Deposits are non-refundable within 24 hours of your reservation date.",
+    "usedOn": [
+      "All pages",
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "All pages": 21,
+      "Terms & Conditions": 8
+    }
+  },
+  {
+    "key": "vip-terms.min-label",
+    "group": "VIP Terms",
+    "label": "Min Label",
+    "order": 26,
+    "type": "line",
+    "default": "Minimum spend:",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 22
+    }
+  },
+  {
+    "key": "package.sunset.name",
+    "group": "VIP Bottle Packages · Sunset",
+    "label": "Name",
+    "order": 27,
+    "type": "line",
+    "default": "Sunset Lounge",
+    "usedOn": [
+      "All pages",
+      "Menus",
+      "Packages",
+      "Private Bookings"
+    ],
+    "positions": {
+      "All pages": 23,
+      "Menus": 2,
+      "Packages": 2,
+      "Private Bookings": 8
+    }
+  },
+  {
+    "key": "package.sunset.price",
+    "group": "VIP Bottle Packages · Sunset",
+    "label": "Price",
+    "order": 28,
+    "type": "line",
+    "default": "₱3,500",
+    "usedOn": [
+      "All pages",
+      "Menus",
+      "Packages",
+      "Private Bookings"
+    ],
+    "positions": {
+      "All pages": 24,
+      "Menus": 4,
+      "Packages": 4,
+      "Private Bookings": 10
+    }
+  },
+  {
+    "key": "package.champagne.name",
+    "group": "VIP Bottle Packages · Champagne",
+    "label": "Name",
+    "order": 29,
+    "type": "line",
+    "default": "Champagne Showers",
+    "usedOn": [
+      "All pages",
+      "Menus",
+      "Packages",
+      "Private Bookings"
+    ],
+    "positions": {
+      "All pages": 25,
+      "Menus": 5,
+      "Packages": 5,
+      "Private Bookings": 11
+    }
+  },
+  {
+    "key": "package.champagne.price",
+    "group": "VIP Bottle Packages · Champagne",
+    "label": "Price",
+    "order": 30,
+    "type": "line",
+    "default": "₱6,500",
+    "usedOn": [
+      "All pages",
+      "Menus",
+      "Packages",
+      "Private Bookings"
+    ],
+    "positions": {
+      "All pages": 26,
+      "Menus": 7,
+      "Packages": 7,
+      "Private Bookings": 13
+    }
+  },
+  {
+    "key": "package.island-king.menu-name",
+    "group": "VIP Bottle Packages · Island King",
+    "label": "Name on the Menu page",
+    "order": 31,
+    "type": "line",
+    "default": "Island King",
+    "usedOn": [
+      "All pages",
+      "Menus"
+    ],
+    "positions": {
+      "All pages": 27,
+      "Menus": 8
+    }
+  },
+  {
+    "key": "package.island-king.price",
+    "group": "VIP Bottle Packages · Island King",
+    "label": "Price",
+    "order": 32,
+    "type": "line",
+    "default": "₱10,000",
+    "usedOn": [
+      "All pages",
+      "Menus",
+      "Packages",
+      "Private Bookings"
+    ],
+    "positions": {
+      "All pages": 28,
+      "Menus": 10,
+      "Packages": 10,
+      "Private Bookings": 16
+    }
+  },
+  {
+    "key": "vip-terms.min-note",
+    "group": "VIP Terms",
+    "label": "Min Note",
+    "order": 33,
+    "type": "line",
+    "default": "consumable on bottle service and food.",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 29
+    }
+  },
+  {
+    "key": "vip-terms.id-label",
+    "group": "VIP Terms",
+    "label": "Id Label",
+    "order": 34,
+    "type": "line",
+    "default": "18+ with valid ID:",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 30
+    }
+  },
+  {
+    "key": "vip-terms.id",
+    "group": "VIP Terms",
+    "label": "Id",
+    "order": 35,
+    "type": "line",
+    "default": "Every guest at the table must present a government-issued ID after 8:00 PM.",
+    "usedOn": [
+      "All pages",
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "All pages": 31,
+      "Terms & Conditions": 11
+    }
+  },
+  {
+    "key": "vip-terms.rules-label",
+    "group": "VIP Terms",
+    "label": "Rules Label",
+    "order": 36,
+    "type": "line",
+    "default": "House rules:",
+    "usedOn": [
+      "All pages"
+    ],
+    "positions": {
+      "All pages": 32
+    }
+  },
+  {
+    "key": "vip-terms.rules",
+    "group": "VIP Terms",
+    "label": "Rules",
+    "order": 37,
+    "type": "textarea",
+    "default": "Our dress code and venue policies apply to all VIP guests. Management may refuse entry or service to keep the night safe.",
+    "usedOn": [
+      "All pages",
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "All pages": 33,
+      "Terms & Conditions": 12
+    }
+  },
+  {
+    "key": "gallery.banner.title",
+    "group": "Gallery · Page banner",
+    "label": "Title",
+    "order": 38,
+    "type": "line",
+    "default": "Photo Gallery",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 0
+    }
+  },
+  {
+    "key": "gallery.banner.subtitle",
+    "group": "Gallery · Page banner",
+    "label": "Subtitle",
+    "order": 39,
+    "type": "line",
+    "default": "Good music. Great people. Unforgettable moments.",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 1
+    }
+  },
+  {
+    "key": "gallery.kicker",
+    "group": "Gallery",
+    "label": "Small label above the title",
+    "order": 40,
+    "type": "line",
+    "default": "GALLERY",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 2
+    }
+  },
+  {
+    "key": "gallery.heading",
+    "group": "Gallery",
+    "label": "Heading",
+    "order": 41,
+    "type": "line",
+    "default": "Moments at Siargao Beach Club",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 3
+    }
+  },
+  {
+    "key": "gallery.intro",
+    "group": "Gallery",
+    "label": "Intro text",
+    "order": 42,
+    "type": "line",
+    "default": "Good music. Great people. Unforgettable moments. Browse our party event albums below.",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 4
+    }
+  },
+  {
+    "key": "gallery.photos-label",
+    "group": "Gallery",
+    "label": "Photos Label",
+    "order": 43,
+    "type": "line",
+    "default": "MORE PARTY VIBE MOMENTS · TAP TO ENLARGE",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 5
+    }
+  },
+  {
+    "key": "gallery.albums-note",
+    "group": "Gallery",
+    "label": "Albums Note",
+    "order": 44,
+    "type": "line",
+    "default": "📸 Were you at SBC last night? Find your high-res party photos in our Facebook Albums!",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 6
+    }
+  },
+  {
+    "key": "social.kicker",
+    "group": "Social",
+    "label": "Small label above the title",
+    "order": 45,
+    "type": "line",
+    "default": "CONNECT WITH OUR SOCIALS",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 7
+    }
+  },
+  {
+    "key": "social.heading",
+    "group": "Social",
+    "label": "Heading",
+    "order": 46,
+    "type": "line",
+    "default": "Life at SBC",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 8
+    }
+  },
+  {
+    "key": "social.intro",
+    "group": "Social",
+    "label": "Intro text",
+    "order": 47,
+    "type": "line",
+    "default": "Catch daily party highlights, DJ sets, and island vibes across our socials.",
+    "usedOn": [
+      "Gallery"
+    ],
+    "positions": {
+      "Gallery": 9
+    }
+  },
+  {
+    "key": "guides.banner.title",
+    "group": "Guides · Page banner",
+    "label": "Title",
+    "order": 48,
+    "type": "line",
+    "default": "Siargao Guides",
+    "usedOn": [
+      "Guides"
+    ],
+    "positions": {
+      "Guides": 0
+    }
+  },
+  {
+    "key": "guides.banner.subtitle",
+    "group": "Guides · Page banner",
+    "label": "Subtitle",
+    "order": 49,
+    "type": "line",
+    "default": "Make the most of your island trip — then end every night at SBC.",
+    "usedOn": [
+      "Guides"
+    ],
+    "positions": {
+      "Guides": 1
+    }
+  },
+  {
+    "key": "guide.do.title",
+    "group": "Guides · Do",
+    "label": "Title",
+    "order": 50,
+    "type": "line",
+    "default": "Do",
+    "usedOn": [
+      "Guides",
+      "Homepage"
+    ],
+    "positions": {
+      "Guides": 2,
+      "Homepage": 84
+    }
+  },
+  {
+    "key": "guide.eat-drink.title",
+    "group": "Guides · Eat & Drink",
+    "label": "Title",
+    "order": 51,
+    "type": "line",
+    "default": "Eat & Drink",
+    "usedOn": [
+      "Guides",
+      "Homepage"
+    ],
+    "positions": {
+      "Guides": 3,
+      "Homepage": 85
+    }
+  },
+  {
+    "key": "guide.locations.title",
+    "group": "Guides · Locations",
+    "label": "Title",
+    "order": 52,
+    "type": "line",
+    "default": "Locations",
+    "usedOn": [
+      "Guides",
+      "Homepage"
+    ],
+    "positions": {
+      "Guides": 4,
+      "Homepage": 86
+    }
+  },
+  {
+    "key": "guide.getting-here.title",
+    "group": "Guides · Getting Here",
+    "label": "Title",
+    "order": 53,
+    "type": "line",
+    "default": "Getting Here",
+    "usedOn": [
+      "Guides",
+      "Homepage"
+    ],
+    "positions": {
+      "Guides": 5,
+      "Homepage": 87
+    }
+  },
+  {
+    "key": "guide.see.title",
+    "group": "Guides · See",
+    "label": "Title",
+    "order": 54,
+    "type": "line",
+    "default": "See",
+    "usedOn": [
+      "Guides",
+      "Homepage"
+    ],
+    "positions": {
+      "Guides": 6,
+      "Homepage": 88
+    }
+  },
+  {
+    "key": "guide.party.title",
+    "group": "Guides · Party",
+    "label": "Title",
+    "order": 55,
+    "type": "line",
+    "default": "Party",
+    "usedOn": [
+      "Guides",
+      "Homepage"
+    ],
+    "positions": {
+      "Guides": 7,
+      "Homepage": 89
+    }
+  },
+  {
+    "key": "guide.do.p1",
+    "group": "Guides · Do",
+    "label": "Paragraph 1",
+    "order": 56,
+    "type": "textarea",
+    "default": "Siargao is the surfing capital of the Philippines — catch a lesson or watch the pros at the famous Cloud 9 break in General Luna.",
+    "usedOn": [
+      "Guides"
+    ],
+    "positions": {
+      "Guides": 8
+    }
+  },
+  {
+    "key": "guide.do.p2",
+    "group": "Guides · Do",
+    "label": "Paragraph 2",
+    "order": 57,
+    "type": "textarea",
+    "default": "Spend a day island hopping to Naked Island, Daku Island and Guyam Island, just off the General Luna coast.",
+    "usedOn": [
+      "Guides"
+    ],
+    "positions": {
+      "Guides": 9
+    }
+  },
+  {
+    "key": "guide.eat-drink.p1",
+    "group": "Guides · Eat & Drink",
+    "label": "Paragraph 1",
+    "order": 58,
+    "type": "textarea",
+    "default": "General Luna is packed with cafés and restaurants along Tourism Road. Start your night at SBC with Happy Hour — Unlimited Wings / Shrimps — then try the Grilled Seafood Platter, Kinilaw or Sizzling Sisig from our Island Eats menu.",
+    "usedOn": [
+      "Guides"
+    ],
+    "positions": {
+      "Guides": 10
+    }
+  },
+  {
+    "key": "guide.see.p1",
+    "group": "Guides · See",
+    "label": "Paragraph 1",
+    "order": 59,
+    "type": "textarea",
+    "default": "Visit the Magpupungko Rock Pools in Pilar (best at low tide), the Sugba Lagoon in Del Carmen, and the Cloud 9 boardwalk at sunset.",
+    "usedOn": [
+      "Guides"
+    ],
+    "positions": {
+      "Guides": 11
+    }
+  },
+  {
+    "key": "guide.locations.p1",
+    "group": "Guides · Locations",
+    "label": "Paragraph 1",
+    "order": 60,
+    "type": "textarea",
+    "default": "Siargao Beach Club is on Tourism Road, Purok 3, General Luna, Surigao del Norte — about 5 minutes from Cloud 9 by tuk-tuk.",
+    "usedOn": [
+      "Guides"
+    ],
+    "positions": {
+      "Guides": 12
+    }
+  },
+  {
+    "key": "guide.getting-here.p1",
+    "group": "Guides · Getting Here",
+    "label": "Paragraph 1",
+    "order": 61,
+    "type": "textarea",
+    "default": "Fly into Sayak Airport in Del Carmen, then take a van or private transfer to General Luna. Around town, tuk-tuks and scooters are the easiest way to get around — ask your driver for Siargao Beach Club on Tourism Road.",
+    "usedOn": [
+      "Guides"
+    ],
+    "positions": {
+      "Guides": 13
+    }
+  },
+  {
+    "key": "guide.party.p1",
+    "group": "Guides · Party",
+    "label": "Paragraph 1",
+    "order": 62,
+    "type": "textarea",
+    "default": "There's a party every night at SBC: Locals Night, Foam Parties on Tuesdays and Saturdays, Midweek, Retrospect, Live Sessions and Ladies Night. Door fee applies; strictly 18+ after 8:00 PM with valid ID.",
+    "usedOn": [
+      "Guides"
+    ],
+    "positions": {
+      "Guides": 14
+    }
+  },
+  {
+    "key": "home.venue.title",
+    "group": "Homepage · The Venue",
+    "label": "Title",
+    "order": 63,
+    "type": "line",
+    "default": "The Venue",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 0
+    }
+  },
+  {
+    "key": "home.venue.main-stage",
+    "group": "Homepage · The Venue",
+    "label": "Main Stage card",
+    "order": 64,
+    "type": "textarea",
+    "default": "SBC\nMain Stage",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 1
+    }
+  },
+  {
+    "key": "home.venue.red-bar",
+    "group": "Homepage · The Venue",
+    "label": "Red Bar card",
+    "order": 65,
+    "type": "textarea",
+    "default": "Red Bar\nAfter Party",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 2
+    }
+  },
+  {
+    "key": "home.venue.beachfront-lounge",
+    "group": "Homepage · The Venue",
+    "label": "Beachfront Lounge card",
+    "order": 66,
+    "type": "textarea",
+    "default": "Beachfront\nLounge",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 3
+    }
+  },
+  {
+    "key": "home.venue.vip-tables",
+    "group": "Homepage · The Venue",
+    "label": "VIP Tables card",
+    "order": 67,
+    "type": "textarea",
+    "default": "VIP\nTables",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 4
+    }
+  },
+  {
+    "key": "home.venue.foam-parties",
+    "group": "Homepage · The Venue",
+    "label": "Foam Parties card",
+    "order": 68,
+    "type": "textarea",
+    "default": "Foam\nParties",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 5
+    }
+  },
+  {
+    "key": "home.venue.food-drinks",
+    "group": "Homepage · The Venue",
+    "label": "Food & Drinks card",
+    "order": 69,
+    "type": "textarea",
+    "default": "Food &\nDrinks",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 6
+    }
+  },
+  {
+    "key": "home.welcome.heading",
+    "group": "Homepage · Welcome",
+    "label": "Heading",
+    "order": 70,
+    "type": "line",
+    "default": "Welcome to SBC",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 7
+    }
+  },
+  {
+    "key": "home.welcome.subheading",
+    "group": "Homepage · Welcome",
+    "label": "Sub-heading",
+    "order": 71,
+    "type": "line",
+    "default": "The Island's Ultimate Party Destination",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 8
+    }
+  },
+  {
+    "key": "home.welcome.text",
+    "group": "Homepage · Welcome",
+    "label": "Text",
+    "order": 72,
+    "type": "textarea",
+    "default": "For live DJs, fire shows, beachfront cocktails and unforgettable island parties every night — Siargao Beach Club is where music, beach, and freedom collide on Tourism Road, General Luna.",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 9
+    }
+  },
+  {
+    "key": "home.welcome.badge1",
+    "group": "Homepage · Welcome",
+    "label": "Badge1",
+    "order": 73,
+    "type": "line",
+    "default": "Beachfront",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 10
+    }
+  },
+  {
+    "key": "home.welcome.badge2",
+    "group": "Homepage · Welcome",
+    "label": "Badge2",
+    "order": 74,
+    "type": "line",
+    "default": "18+ After 8PM",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 11
+    }
+  },
+  {
+    "key": "home.book.heading",
+    "group": "Homepage · Book",
+    "label": "Heading",
+    "order": 75,
+    "type": "line",
+    "default": "Book Your VIP Table",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 12
+    }
+  },
+  {
+    "key": "home.book.text",
+    "group": "Homepage · Book",
+    "label": "Text",
+    "order": 76,
+    "type": "line",
+    "default": "DJ Booth · Stage Front · Beachfront Lounge — reserve ahead for the best spots",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 13
+    }
+  },
+  {
+    "key": "home.stats.1-number",
+    "group": "Homepage · Stats",
+    "label": "#1 Number",
+    "order": 77,
+    "type": "line",
+    "default": "7",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 14
+    }
+  },
+  {
+    "key": "home.stats.1-label",
+    "group": "Homepage · Stats",
+    "label": "#1 Label",
+    "order": 78,
+    "type": "line",
+    "default": "Party Nights a Week",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 15
+    }
+  },
+  {
+    "key": "home.stats.2-number",
+    "group": "Homepage · Stats",
+    "label": "#2 Number",
+    "order": 79,
+    "type": "line",
+    "default": "2",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 16
+    }
+  },
+  {
+    "key": "home.stats.2-label",
+    "group": "Homepage · Stats",
+    "label": "#2 Label",
+    "order": 80,
+    "type": "line",
+    "default": "Stages",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 17
+    }
+  },
+  {
+    "key": "home.stats.3-number",
+    "group": "Homepage · Stats",
+    "label": "#3 Number",
+    "order": 81,
+    "type": "line",
+    "default": "3",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 18
+    }
+  },
+  {
+    "key": "home.stats.3-label",
+    "group": "Homepage · Stats",
+    "label": "#3 Label",
+    "order": 82,
+    "type": "line",
+    "default": "VIP Zones",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 19
+    }
+  },
+  {
+    "key": "home.stats.4-number",
+    "group": "Homepage · Stats",
+    "label": "#4 Number",
+    "order": 83,
+    "type": "line",
+    "default": "2",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 20
+    }
+  },
+  {
+    "key": "home.stats.4-label",
+    "group": "Homepage · Stats",
+    "label": "#4 Label",
+    "order": 84,
+    "type": "line",
+    "default": "Foam Parties Weekly",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 21
+    }
+  },
+  {
+    "key": "home.stats.5-number",
+    "group": "Homepage · Stats",
+    "label": "#5 Number",
+    "order": 85,
+    "type": "line",
+    "default": "8",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 22
+    }
+  },
+  {
+    "key": "home.stats.5-label",
+    "group": "Homepage · Stats",
+    "label": "#5 Label",
+    "order": 86,
+    "type": "line",
+    "default": "Resident DJs & Acts",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 23
+    }
+  },
+  {
+    "key": "home.stats.6-number",
+    "group": "Homepage · Stats",
+    "label": "#6 Number",
+    "order": 87,
+    "type": "line",
+    "default": "LIVE",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 24
+    }
+  },
+  {
+    "key": "home.stats.6-label",
+    "group": "Homepage · Stats",
+    "label": "#6 Label",
+    "order": 88,
+    "type": "line",
+    "default": "Bands & Firedancers",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 25
+    }
+  },
+  {
+    "key": "home.amenities.1",
+    "group": "Homepage · Amenities",
+    "label": "Item 1",
+    "order": 89,
+    "type": "line",
+    "default": "Main Stage (Band / DJs)",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 26
+    }
+  },
+  {
+    "key": "home.amenities.2",
+    "group": "Homepage · Amenities",
+    "label": "Item 2",
+    "order": 90,
+    "type": "line",
+    "default": "Red Bar After Party",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 27
+    }
+  },
+  {
+    "key": "home.amenities.3",
+    "group": "Homepage · Amenities",
+    "label": "Item 3",
+    "order": 91,
+    "type": "line",
+    "default": "Beachfront Lounge",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 28
+    }
+  },
+  {
+    "key": "home.amenities.4",
+    "group": "Homepage · Amenities",
+    "label": "Item 4",
+    "order": 92,
+    "type": "line",
+    "default": "DJ Booth VIP",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 29
+    }
+  },
+  {
+    "key": "home.amenities.5",
+    "group": "Homepage · Amenities",
+    "label": "Item 5",
+    "order": 93,
+    "type": "line",
+    "default": "Happy Hour",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 30
+    }
+  },
+  {
+    "key": "home.amenities.6",
+    "group": "Homepage · Amenities",
+    "label": "Item 6",
+    "order": 94,
+    "type": "line",
+    "default": "Unlimited Wings / Shrimps",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 31
+    }
+  },
+  {
+    "key": "home.amenities.7",
+    "group": "Homepage · Amenities",
+    "label": "Item 7",
+    "order": 95,
+    "type": "line",
+    "default": "Foam Showers",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 32
+    }
+  },
+  {
+    "key": "home.amenities.8",
+    "group": "Homepage · Amenities",
+    "label": "Item 8",
+    "order": 96,
+    "type": "line",
+    "default": "Firedancers",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 33
+    }
+  },
+  {
+    "key": "home.amenities.9",
+    "group": "Homepage · Amenities",
+    "label": "Item 9",
+    "order": 97,
+    "type": "line",
+    "default": "Outdoor Seating",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 34
+    }
+  },
+  {
+    "key": "home.amenities.10",
+    "group": "Homepage · Amenities",
+    "label": "Item 10",
+    "order": 98,
+    "type": "line",
+    "default": "Dine-in & Takeout",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 35
+    }
+  },
+  {
+    "key": "home.amenities.11",
+    "group": "Homepage · Amenities",
+    "label": "Item 11",
+    "order": 99,
+    "type": "line",
+    "default": "VIP Reservations",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 36
+    }
+  },
+  {
+    "key": "home.amenities.12",
+    "group": "Homepage · Amenities",
+    "label": "Item 12",
+    "order": 100,
+    "type": "line",
+    "default": "And More!",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 37
+    }
+  },
+  {
+    "key": "home.specials.title",
+    "group": "Homepage · Specials",
+    "label": "Title",
+    "order": 101,
+    "type": "line",
+    "default": "Specials",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 38
+    }
+  },
+  {
+    "key": "special.happy-hour.kicker",
+    "group": "Specials · Happy Hour",
+    "label": "Small label above the title",
+    "order": 102,
+    "type": "line",
+    "default": "Promo",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 39,
+      "Specials": 2
+    }
+  },
+  {
+    "key": "special.happy-hour.title",
+    "group": "Specials · Happy Hour",
+    "label": "Title",
+    "order": 103,
+    "type": "line",
+    "default": "Happy Hour",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 40,
+      "Specials": 3
+    }
+  },
+  {
+    "key": "special.happy-hour.short",
+    "group": "Specials · Happy Hour",
+    "label": "Short text (on cards)",
+    "order": 104,
+    "type": "line",
+    "default": "Unlimited Wings / Shrimps",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 41
+    }
+  },
+  {
+    "key": "special.foam-party.kicker",
+    "group": "Specials · Foam Party",
+    "label": "Small label above the title",
+    "order": 105,
+    "type": "line",
+    "default": "Tuesday & Saturday",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 42,
+      "Specials": 5
+    }
+  },
+  {
+    "key": "special.foam-party.title",
+    "group": "Specials · Foam Party",
+    "label": "Title",
+    "order": 106,
+    "type": "line",
+    "default": "Foam Party",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 43,
+      "Specials": 6
+    }
+  },
+  {
+    "key": "special.foam-party.short",
+    "group": "Specials · Foam Party",
+    "label": "Short text (on cards)",
+    "order": 107,
+    "type": "line",
+    "default": "Foam Showers 11:00PM",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 44
+    }
+  },
+  {
+    "key": "special.locals-night.kicker",
+    "group": "Specials · Locals Night",
+    "label": "Small label above the title",
+    "order": 108,
+    "type": "line",
+    "default": "Every Monday",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 45,
+      "Specials": 8
+    }
+  },
+  {
+    "key": "special.locals-night.title",
+    "group": "Specials · Locals Night",
+    "label": "Title",
+    "order": 109,
+    "type": "line",
+    "default": "Locals Night",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 46,
+      "Specials": 9
+    }
+  },
+  {
+    "key": "special.locals-night.short",
+    "group": "Specials · Locals Night",
+    "label": "Short text (on cards)",
+    "order": 110,
+    "type": "line",
+    "default": "Free Entrance for Siargao-nons",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 47
+    }
+  },
+  {
+    "key": "special.ladies-night.kicker",
+    "group": "Specials · Ladies Night",
+    "label": "Small label above the title",
+    "order": 111,
+    "type": "line",
+    "default": "Every Sunday",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 48,
+      "Specials": 14
+    }
+  },
+  {
+    "key": "special.ladies-night.title",
+    "group": "Specials · Ladies Night",
+    "label": "Title",
+    "order": 112,
+    "type": "line",
+    "default": "Ladies Night",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 49,
+      "Specials": 15
+    }
+  },
+  {
+    "key": "special.ladies-night.short",
+    "group": "Specials · Ladies Night",
+    "label": "Short text (on cards)",
+    "order": 113,
+    "type": "line",
+    "default": "Free Drink for the Ladies",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 50
+    }
+  },
+  {
+    "key": "special.midweek.kicker",
+    "group": "Specials · Midweek",
+    "label": "Small label above the title",
+    "order": 114,
+    "type": "line",
+    "default": "Every Wednesday",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 51,
+      "Specials": 11
+    }
+  },
+  {
+    "key": "special.midweek.title",
+    "group": "Specials · Midweek",
+    "label": "Title",
+    "order": 115,
+    "type": "line",
+    "default": "Midweek",
+    "usedOn": [
+      "Homepage",
+      "Specials"
+    ],
+    "positions": {
+      "Homepage": 52,
+      "Specials": 12
+    }
+  },
+  {
+    "key": "special.midweek.short",
+    "group": "Specials · Midweek",
+    "label": "Short text (on cards)",
+    "order": 116,
+    "type": "line",
+    "default": "Drink Promos All Night",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 53
+    }
+  },
+  {
+    "key": "special.vip-packages.kicker",
+    "group": "Specials · VIP Packages",
+    "label": "Small label above the title",
+    "order": 117,
+    "type": "line",
+    "default": "From ₱3,500",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 54
+    }
+  },
+  {
+    "key": "special.vip-packages.title",
+    "group": "Specials · VIP Packages",
+    "label": "Title",
+    "order": 118,
+    "type": "line",
+    "default": "VIP Bottle Packages",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 55
+    }
+  },
+  {
+    "key": "special.vip-packages.short",
+    "group": "Specials · VIP Packages",
+    "label": "Short text (on cards)",
+    "order": 119,
+    "type": "line",
+    "default": "Sunset Lounge · Champagne Showers · Island King",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 56
+    }
+  },
+  {
+    "key": "home.events.title",
+    "group": "Homepage · Events",
+    "label": "Title",
+    "order": 120,
+    "type": "line",
+    "default": "Upcoming Events",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 57
+    }
+  },
+  {
+    "key": "event.monday.title",
+    "group": "Weekly Events · Monday",
+    "label": "Title",
+    "order": 121,
+    "type": "line",
+    "default": "Locals Night",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 58,
+      "Upcoming Events": 3,
+      "Event Pages": 0
+    }
+  },
+  {
+    "key": "event.monday.desc",
+    "group": "Weekly Events · Monday",
+    "label": "Description",
+    "order": 122,
+    "type": "line",
+    "default": "Free Entrance for Siargao-nons",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 59,
+      "Upcoming Events": 4,
+      "Event Pages": 1
+    }
+  },
+  {
+    "key": "event.monday.when",
+    "group": "Weekly Events · Monday",
+    "label": "Day & time",
+    "order": 123,
+    "type": "line",
+    "default": "Monday · From 9:00 PM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 60,
+      "Upcoming Events": 2,
+      "Event Pages": 3
+    }
+  },
+  {
+    "key": "event.tuesday.title",
+    "group": "Weekly Events · Tuesday",
+    "label": "Title",
+    "order": 124,
+    "type": "line",
+    "default": "Foam Party",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 61,
+      "Upcoming Events": 6,
+      "Event Pages": 5
+    }
+  },
+  {
+    "key": "event.tuesday.desc",
+    "group": "Weekly Events · Tuesday",
+    "label": "Description",
+    "order": 125,
+    "type": "line",
+    "default": "Foam Showers 11:00PM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 62,
+      "Upcoming Events": 7,
+      "Event Pages": 0
+    }
+  },
+  {
+    "key": "event.tuesday.when",
+    "group": "Weekly Events · Tuesday",
+    "label": "Day & time",
+    "order": 126,
+    "type": "line",
+    "default": "Tuesday · Foam at 11:00 PM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 63,
+      "Upcoming Events": 5,
+      "Event Pages": 2
+    }
+  },
+  {
+    "key": "event.wednesday.title",
+    "group": "Weekly Events · Wednesday",
+    "label": "Title",
+    "order": 127,
+    "type": "line",
+    "default": "Midweek",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 64,
+      "Upcoming Events": 9,
+      "Event Pages": 6
+    }
+  },
+  {
+    "key": "event.wednesday.desc",
+    "group": "Weekly Events · Wednesday",
+    "label": "Description",
+    "order": 128,
+    "type": "line",
+    "default": "Drink Promos All Night",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 65,
+      "Upcoming Events": 10,
+      "Event Pages": 0
+    }
+  },
+  {
+    "key": "event.wednesday.when",
+    "group": "Weekly Events · Wednesday",
+    "label": "Day & time",
+    "order": 129,
+    "type": "line",
+    "default": "Wednesday · From 9:00 PM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 66,
+      "Upcoming Events": 8,
+      "Event Pages": 2
+    }
+  },
+  {
+    "key": "event.thursday.title",
+    "group": "Weekly Events · Thursday",
+    "label": "Title",
+    "order": 130,
+    "type": "line",
+    "default": "Retrospect",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 67,
+      "Upcoming Events": 12,
+      "Event Pages": 7
+    }
+  },
+  {
+    "key": "event.thursday.desc",
+    "group": "Weekly Events · Thursday",
+    "label": "Description",
+    "order": 131,
+    "type": "line",
+    "default": "Club and Dance Classics",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 68,
+      "Upcoming Events": 13,
+      "Event Pages": 0
+    }
+  },
+  {
+    "key": "event.thursday.when",
+    "group": "Weekly Events · Thursday",
+    "label": "Day & time",
+    "order": 132,
+    "type": "line",
+    "default": "Thursday · From 9:00 PM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 69,
+      "Upcoming Events": 11,
+      "Event Pages": 1
+    }
+  },
+  {
+    "key": "event.friday.title",
+    "group": "Weekly Events · Friday",
+    "label": "Title",
+    "order": 133,
+    "type": "line",
+    "default": "Live Sessions",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 70,
+      "Upcoming Events": 15,
+      "Event Pages": 8
+    }
+  },
+  {
+    "key": "event.friday.desc",
+    "group": "Weekly Events · Friday",
+    "label": "Description",
+    "order": 134,
+    "type": "line",
+    "default": "Main Stage Ends 1:00AM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 71,
+      "Upcoming Events": 16,
+      "Event Pages": 0
+    }
+  },
+  {
+    "key": "event.friday.when",
+    "group": "Weekly Events · Friday",
+    "label": "Day & time",
+    "order": 135,
+    "type": "line",
+    "default": "Friday · From 9:00 PM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 72,
+      "Upcoming Events": 14,
+      "Event Pages": 1
+    }
+  },
+  {
+    "key": "event.saturday.title",
+    "group": "Weekly Events · Saturday",
+    "label": "Title",
+    "order": 136,
+    "type": "line",
+    "default": "Foam Party",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 73,
+      "Upcoming Events": 18,
+      "Event Pages": 9
+    }
+  },
+  {
+    "key": "event.saturday.desc",
+    "group": "Weekly Events · Saturday",
+    "label": "Description",
+    "order": 137,
+    "type": "line",
+    "default": "Foam Showers 11:00PM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 74,
+      "Upcoming Events": 19,
+      "Event Pages": 0
+    }
+  },
+  {
+    "key": "event.saturday.when",
+    "group": "Weekly Events · Saturday",
+    "label": "Day & time",
+    "order": 138,
+    "type": "line",
+    "default": "Saturday · Foam at 11:00 PM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 75,
+      "Upcoming Events": 17,
+      "Event Pages": 1
+    }
+  },
+  {
+    "key": "event.sunday.title",
+    "group": "Weekly Events · Sunday",
+    "label": "Title",
+    "order": 139,
+    "type": "line",
+    "default": "Ladies Night",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 76,
+      "Upcoming Events": 21,
+      "Event Pages": 10
+    }
+  },
+  {
+    "key": "event.sunday.desc",
+    "group": "Weekly Events · Sunday",
+    "label": "Description",
+    "order": 140,
+    "type": "line",
+    "default": "Free Drink for the Ladies",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 77,
+      "Upcoming Events": 22,
+      "Event Pages": 0
+    }
+  },
+  {
+    "key": "event.sunday.when",
+    "group": "Weekly Events · Sunday",
+    "label": "Day & time",
+    "order": 141,
+    "type": "line",
+    "default": "Sunday · From 9:00 PM",
+    "usedOn": [
+      "Homepage",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Homepage": 78,
+      "Upcoming Events": 20,
+      "Event Pages": 2
+    }
+  },
+  {
+    "key": "home.about.heading",
+    "group": "Homepage · About",
+    "label": "Heading",
+    "order": 142,
+    "type": "line",
+    "default": "Siargao Beach Club Has It All: Live DJs, Fire Shows, and a Party Every Night.",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 79
+    }
+  },
+  {
+    "key": "home.about.p1",
+    "group": "Homepage · About",
+    "label": "Paragraph 1",
+    "order": 143,
+    "type": "textarea",
+    "default": "Siargao Beach Club is the island's ultimate party destination in General Luna — seven nights a week of live bands, resident DJs, firedancers and beachfront cocktails, just ~5 minutes from Cloud 9 along Tourism Road.",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 80
+    }
+  },
+  {
+    "key": "home.about.p2",
+    "group": "Homepage · About",
+    "label": "Paragraph 2",
+    "order": 144,
+    "type": "textarea",
+    "default": "Every night brings a different vibe: Locals Night on Mondays, Foam Parties every Tuesday and Saturday with foam showers at 11:00PM, Midweek drink promos, Retrospect club and dance classics on Thursdays, Live Sessions on Fridays and Ladies Night on Sundays. When the Main Stage winds down, the Red Bar keeps the after party going.",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 81
+    }
+  },
+  {
+    "key": "home.about.p3",
+    "group": "Homepage · About",
+    "label": "Paragraph 3",
+    "order": 145,
+    "type": "textarea",
+    "default": "Reserve a VIP table at the DJ Booth, Stage Front or Beachfront Lounge, choose a bottle package, and let the island take care of the rest.",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 82
+    }
+  },
+  {
+    "key": "home.guides.title",
+    "group": "Homepage · Guides",
+    "label": "Title",
+    "order": 146,
+    "type": "line",
+    "default": "Guides",
+    "usedOn": [
+      "Homepage"
+    ],
+    "positions": {
+      "Homepage": 83
+    }
+  },
+  {
+    "key": "location.banner.title",
+    "group": "Location · Page banner",
+    "label": "Title",
+    "order": 147,
+    "type": "line",
+    "default": "Location",
+    "usedOn": [
+      "Location"
+    ],
+    "positions": {
+      "Location": 0
+    }
+  },
+  {
+    "key": "location.banner.subtitle",
+    "group": "Location · Page banner",
+    "label": "Subtitle",
+    "order": 148,
+    "type": "line",
+    "default": "Tourism Road, Purok 3, General Luna — about 5 minutes from Cloud 9 by tuk-tuk.",
+    "usedOn": [
+      "Location"
+    ],
+    "positions": {
+      "Location": 1
+    }
+  },
+  {
+    "key": "location.kicker",
+    "group": "Location",
+    "label": "Small label above the title",
+    "order": 149,
+    "type": "line",
+    "default": "VISIT US",
+    "usedOn": [
+      "Location"
+    ],
+    "positions": {
+      "Location": 2
+    }
+  },
+  {
+    "key": "location.heading",
+    "group": "Location",
+    "label": "Heading",
+    "order": 150,
+    "type": "line",
+    "default": "Find Us in Paradise",
+    "usedOn": [
+      "Location"
+    ],
+    "positions": {
+      "Location": 3
+    }
+  },
+  {
+    "key": "location.intro",
+    "group": "Location",
+    "label": "Intro text",
+    "order": 151,
+    "type": "line",
+    "default": "Right at Cloud 9, Siargao — easy to find, impossible to forget.",
+    "usedOn": [
+      "Location"
+    ],
+    "positions": {
+      "Location": 4
+    }
+  },
+  {
+    "key": "location.map-label",
+    "group": "Location",
+    "label": "Map Label",
+    "order": 152,
+    "type": "line",
+    "default": "Cloud 9 · General Luna, Siargao",
+    "usedOn": [
+      "Location"
+    ],
+    "positions": {
+      "Location": 5
+    }
+  },
+  {
+    "key": "contact.address-line",
+    "group": "Contact Info",
+    "label": "Address (one line)",
+    "order": 153,
+    "type": "line",
+    "default": "Tourism Road, Purok 3, General Luna, Surigao del Norte, Philippines, 8419",
+    "usedOn": [
+      "Location"
+    ],
+    "positions": {
+      "Location": 6
+    }
+  },
+  {
+    "key": "menus.banner.title",
+    "group": "Menus · Page banner",
+    "label": "Title",
+    "order": 154,
+    "type": "line",
+    "default": "Food & Drink Menus",
+    "usedOn": [
+      "Menus"
+    ],
+    "positions": {
+      "Menus": 0
+    }
+  },
+  {
+    "key": "menus.banner.subtitle",
+    "group": "Menus · Page banner",
+    "label": "Subtitle",
+    "order": 155,
+    "type": "textarea",
+    "default": "Taste the island — champagnes & spirits, signature cocktails and island eats, served beachfront until late.",
+    "usedOn": [
+      "Menus"
+    ],
+    "positions": {
+      "Menus": 1
+    }
+  },
+  {
+    "key": "package.sunset.menu-details",
+    "group": "VIP Bottle Packages · Sunset",
+    "label": "Details on the Menu page",
+    "order": 156,
+    "type": "line",
+    "default": "Up to 4 pax · 1 bottle (rum/vodka) + 4 mixers",
+    "usedOn": [
+      "Menus",
+      "Packages"
+    ],
+    "positions": {
+      "Menus": 3,
+      "Packages": 3
+    }
+  },
+  {
+    "key": "package.champagne.menu-details",
+    "group": "VIP Bottle Packages · Champagne",
+    "label": "Details on the Menu page",
+    "order": 157,
+    "type": "line",
+    "default": "Up to 6 pax · 2 bottles (champagne/prosecco) + welcome shots",
+    "usedOn": [
+      "Menus",
+      "Packages"
+    ],
+    "positions": {
+      "Menus": 6,
+      "Packages": 6
+    }
+  },
+  {
+    "key": "package.island-king.menu-details",
+    "group": "VIP Bottle Packages · Island King",
+    "label": "Details on the Menu page",
+    "order": 158,
+    "type": "line",
+    "default": "Up to 10 pax · 3 premium bottles + dedicated server",
+    "usedOn": [
+      "Menus",
+      "Packages"
+    ],
+    "positions": {
+      "Menus": 9,
+      "Packages": 9
+    }
+  },
+  {
+    "key": "packages.banner.title",
+    "group": "Packages · Page banner",
+    "label": "Title",
+    "order": 159,
+    "type": "line",
+    "default": "Packages",
+    "usedOn": [
+      "Packages"
+    ],
+    "positions": {
+      "Packages": 0
+    }
+  },
+  {
+    "key": "packages.banner.subtitle",
+    "group": "Packages · Page banner",
+    "label": "Subtitle",
+    "order": 160,
+    "type": "line",
+    "default": "Bottles, tables and celebrations — pick a package and we'll set up the rest.",
+    "usedOn": [
+      "Packages"
+    ],
+    "positions": {
+      "Packages": 1
+    }
+  },
+  {
+    "key": "package.island-king.name",
+    "group": "VIP Bottle Packages · Island King",
+    "label": "Name",
+    "order": 161,
+    "type": "line",
+    "default": "The Island King",
+    "usedOn": [
+      "Packages",
+      "Private Bookings"
+    ],
+    "positions": {
+      "Packages": 8,
+      "Private Bookings": 14
+    }
+  },
+  {
+    "key": "privacy-policy.banner.title",
+    "group": "Privacy Policy · Page banner",
+    "label": "Title",
+    "order": 162,
+    "type": "line",
+    "default": "Privacy Policy",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 0
+    }
+  },
+  {
+    "key": "privacy-policy.banner.subtitle",
+    "group": "Privacy Policy · Page banner",
+    "label": "Subtitle",
+    "order": 163,
+    "type": "textarea",
+    "default": "How we handle your personal information, in line with the Data Privacy Act of 2012 (RA 10173).",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 1
+    }
+  },
+  {
+    "key": "privacy-page.updated",
+    "group": "Privacy Policy page",
+    "label": "Updated",
+    "order": 164,
+    "type": "line",
+    "default": "Last updated: November 3, 2026",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 2
+    }
+  },
+  {
+    "key": "privacy-page.intro",
+    "group": "Privacy Policy page",
+    "label": "Intro text",
+    "order": 165,
+    "type": "textarea",
+    "default": "Siargao Beach Club (\"SBC\", \"we\", \"us\") respects your privacy. This policy explains what personal information we collect through this website and our booking channels, why we collect it, and the choices and rights you have under Republic Act No. 10173, the Data Privacy Act of 2012, and its Implementing Rules.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 3
+    }
+  },
+  {
+    "key": "privacy-page.who",
+    "group": "Privacy Policy page",
+    "label": "Who",
+    "order": 166,
+    "type": "textarea",
+    "default": "Siargao Beach Club is the personal information controller for the information described in this policy. You can reach us at the address, email and phone number listed at the end of this page.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 4
+    }
+  },
+  {
+    "key": "privacy-page.collect-intro",
+    "group": "Privacy Policy page",
+    "label": "Collect Intro",
+    "order": 167,
+    "type": "textarea",
+    "default": "We only collect information you choose to give us, plus a small amount of technical information needed to run the website safely:",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 5
+    }
+  },
+  {
+    "key": "privacy-page.collect-booking",
+    "group": "Privacy Policy page",
+    "label": "Collect Booking",
+    "order": 168,
+    "type": "textarea",
+    "default": "your name, phone number, email address, preferred date, number of guests, and the event, VIP area and package you are interested in.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 6
+    }
+  },
+  {
+    "key": "privacy-page.collect-newsletter",
+    "group": "Privacy Policy page",
+    "label": "Collect Newsletter",
+    "order": 169,
+    "type": "line",
+    "default": "your email address.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 7
+    }
+  },
+  {
+    "key": "privacy-page.collect-reviews",
+    "group": "Privacy Policy page",
+    "label": "Collect Reviews",
+    "order": 170,
+    "type": "line",
+    "default": "the name you enter, your rating, the review category and your comment.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 8
+    }
+  },
+  {
+    "key": "privacy-page.collect-messages",
+    "group": "Privacy Policy page",
+    "label": "Collect Messages",
+    "order": 171,
+    "type": "line",
+    "default": "anything you send us by email, phone, WhatsApp or social media.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 9
+    }
+  },
+  {
+    "key": "privacy-page.collect-security",
+    "group": "Privacy Policy page",
+    "label": "Collect Security",
+    "order": 172,
+    "type": "textarea",
+    "default": "when you submit a form, we store a one-way scrambled (hashed) version of your IP address for up to 2 days to block spam. Our web host also keeps standard server logs (IP address, browser type, pages visited and time).",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 10
+    }
+  },
+  {
+    "key": "privacy-page.use-booking",
+    "group": "Privacy Policy page",
+    "label": "Use Booking",
+    "order": 173,
+    "type": "textarea",
+    "default": "To answer and manage your VIP table request, confirm your reservation and contact you about it. We process this because you asked us to and it is needed to arrange your booking.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 11
+    }
+  },
+  {
+    "key": "privacy-page.use-newsletter",
+    "group": "Privacy Policy page",
+    "label": "Use Newsletter",
+    "order": 174,
+    "type": "textarea",
+    "default": "To send news about our parties, events and promos, only if you ticked the consent box. You can unsubscribe at any time.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 12
+    }
+  },
+  {
+    "key": "privacy-page.use-reviews",
+    "group": "Privacy Policy page",
+    "label": "Use Reviews",
+    "order": 175,
+    "type": "textarea",
+    "default": "To show your review on this website, with your consent. We may hide reviews that are abusive, unlawful or clearly not genuine.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 13
+    }
+  },
+  {
+    "key": "privacy-page.use-security",
+    "group": "Privacy Policy page",
+    "label": "Use Security",
+    "order": 176,
+    "type": "textarea",
+    "default": "To keep the website and our guests safe, prevent spam and misuse, and meet our legal obligations.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 14
+    }
+  },
+  {
+    "key": "privacy-page.no-sell",
+    "group": "Privacy Policy page",
+    "label": "No Sell",
+    "order": 177,
+    "type": "textarea",
+    "default": "We never sell or rent your personal information, and we do not use it for automated decision-making or profiling.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 15
+    }
+  },
+  {
+    "key": "privacy-page.sharing",
+    "group": "Privacy Policy page",
+    "label": "Sharing",
+    "order": 178,
+    "type": "textarea",
+    "default": "Your information is seen only by authorised SBC staff who need it to handle your request. We may share it with service providers that help us run the website and communicate with you (such as our web host and email provider), who may only use it on our instructions. We will also disclose information when required by law, a court order or a government authority.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 16
+    }
+  },
+  {
+    "key": "privacy-page.third-party",
+    "group": "Privacy Policy page",
+    "label": "Third Party",
+    "order": 179,
+    "type": "textarea",
+    "default": "Some parts of this website are provided by other companies, which may receive your IP address and browser details when the page loads: Google Maps (the embedded map), Open-Meteo (the live weather badge), Google Fonts, and the content delivery networks that serve our page styles and icons. Our links to Instagram, Facebook, TikTok, YouTube and WhatsApp take you to those services, which have their own privacy policies.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 17
+    }
+  },
+  {
+    "key": "privacy-page.keep-booking",
+    "group": "Privacy Policy page",
+    "label": "Keep Booking",
+    "order": 180,
+    "type": "textarea",
+    "default": "Booking requests: up to 1 year after your reservation date, unless we need them longer for accounting or legal reasons.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 18
+    }
+  },
+  {
+    "key": "privacy-page.keep-newsletter",
+    "group": "Privacy Policy page",
+    "label": "Keep Newsletter",
+    "order": 181,
+    "type": "line",
+    "default": "Newsletter email: until you unsubscribe or ask us to delete it.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 19
+    }
+  },
+  {
+    "key": "privacy-page.keep-reviews",
+    "group": "Privacy Policy page",
+    "label": "Keep Reviews",
+    "order": 182,
+    "type": "line",
+    "default": "Reviews: for as long as they are shown on the website, or until you ask us to remove them.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 20
+    }
+  },
+  {
+    "key": "privacy-page.keep-security",
+    "group": "Privacy Policy page",
+    "label": "Keep Security",
+    "order": 183,
+    "type": "line",
+    "default": "Hashed IP addresses from forms: deleted automatically after 2 days.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 21
+    }
+  },
+  {
+    "key": "privacy-page.keep-after",
+    "group": "Privacy Policy page",
+    "label": "Keep After",
+    "order": 184,
+    "type": "line",
+    "default": "When information is no longer needed, we delete it or make it anonymous.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 22
+    }
+  },
+  {
+    "key": "privacy-page.security",
+    "group": "Privacy Policy page",
+    "label": "Security",
+    "order": 185,
+    "type": "textarea",
+    "default": "We use reasonable organisational, physical and technical measures to protect your information, including password-protected staff access, limits on failed login attempts, and storing passwords and IP addresses only in scrambled form. No website is completely secure, so if we learn of a personal data breach that affects you, we will notify you and the National Privacy Commission as the law requires.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 23
+    }
+  },
+  {
+    "key": "privacy-page.cookies",
+    "group": "Privacy Policy page",
+    "label": "Cookies",
+    "order": 186,
+    "type": "textarea",
+    "default": "This website does not use advertising or tracking cookies. It saves one small setting in your browser's local storage so we do not keep asking you to leave a review. Staff who sign in to our admin area receive a login cookie that is deleted when they close the browser. You can clear these at any time in your browser settings.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 24
+    }
+  },
+  {
+    "key": "privacy-page.rights-intro",
+    "group": "Privacy Policy page",
+    "label": "Rights Intro",
+    "order": 187,
+    "type": "line",
+    "default": "Under the Data Privacy Act, you have the right to:",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 25
+    }
+  },
+  {
+    "key": "privacy-page.right-informed",
+    "group": "Privacy Policy page",
+    "label": "Right Informed",
+    "order": 188,
+    "type": "line",
+    "default": "be informed about how your personal information is processed;",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 26
+    }
+  },
+  {
+    "key": "privacy-page.right-access",
+    "group": "Privacy Policy page",
+    "label": "Right Access",
+    "order": 189,
+    "type": "line",
+    "default": "access the personal information we hold about you;",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 27
+    }
+  },
+  {
+    "key": "privacy-page.right-correct",
+    "group": "Privacy Policy page",
+    "label": "Right Correct",
+    "order": 190,
+    "type": "line",
+    "default": "have inaccurate or incomplete information corrected;",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 28
+    }
+  },
+  {
+    "key": "privacy-page.right-erase",
+    "group": "Privacy Policy page",
+    "label": "Right Erase",
+    "order": 191,
+    "type": "line",
+    "default": "object to processing, withdraw your consent, or have your information blocked or deleted;",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 29
+    }
+  },
+  {
+    "key": "privacy-page.right-portability",
+    "group": "Privacy Policy page",
+    "label": "Right Portability",
+    "order": 192,
+    "type": "line",
+    "default": "get a copy of your information in a commonly used electronic format;",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 30
+    }
+  },
+  {
+    "key": "privacy-page.right-damages",
+    "group": "Privacy Policy page",
+    "label": "Right Damages",
+    "order": 193,
+    "type": "textarea",
+    "default": "be compensated for damages caused by inaccurate, unlawfully obtained or unauthorised use of your information;",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 31
+    }
+  },
+  {
+    "key": "privacy-page.right-complain",
+    "group": "Privacy Policy page",
+    "label": "Right Complain",
+    "order": 194,
+    "type": "line",
+    "default": "file a complaint with the National Privacy Commission (privacy.gov.ph).",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 32
+    }
+  },
+  {
+    "key": "privacy-page.rights-how",
+    "group": "Privacy Policy page",
+    "label": "Rights How",
+    "order": 195,
+    "type": "textarea",
+    "default": "To use any of these rights, email us using the details below. We will reply within 15 days and may ask you to confirm your identity first.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 33
+    }
+  },
+  {
+    "key": "privacy-page.minors",
+    "group": "Privacy Policy page",
+    "label": "Minors",
+    "order": 196,
+    "type": "textarea",
+    "default": "Our venue and VIP tables are for guests 18 and over. We do not knowingly collect personal information from anyone under 18. If you believe a minor has sent us their details, please contact us and we will delete them.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 34
+    }
+  },
+  {
+    "key": "privacy-page.changes",
+    "group": "Privacy Policy page",
+    "label": "Changes",
+    "order": 197,
+    "type": "textarea",
+    "default": "We may update this policy from time to time. The latest version is always on this page, with the date it was last updated shown at the top.",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 35
+    }
+  },
+  {
+    "key": "privacy-page.contact-intro",
+    "group": "Privacy Policy page",
+    "label": "Contact Intro",
+    "order": 198,
+    "type": "line",
+    "default": "For privacy questions or requests, contact Siargao Beach Club:",
+    "usedOn": [
+      "Privacy Policy"
+    ],
+    "positions": {
+      "Privacy Policy": 36
+    }
+  },
+  {
+    "key": "private-bookings.banner.title",
+    "group": "Private Bookings · Page banner",
+    "label": "Title",
+    "order": 199,
+    "type": "line",
+    "default": "Private Bookings",
+    "usedOn": [
+      "Private Bookings"
+    ],
+    "positions": {
+      "Private Bookings": 0
+    }
+  },
+  {
+    "key": "private-bookings.banner.subtitle",
+    "group": "Private Bookings · Page banner",
+    "label": "Subtitle",
+    "order": 200,
+    "type": "textarea",
+    "default": "Reserve your VIP table — pick your zone, choose a bottle package and we'll take care of the rest.",
+    "usedOn": [
+      "Private Bookings"
+    ],
+    "positions": {
+      "Private Bookings": 1
+    }
+  },
+  {
+    "key": "zone.dj-booth-vip.title",
+    "group": "VIP Zones · DJ Booth VIP",
+    "label": "Title",
+    "order": 201,
+    "type": "line",
+    "default": "DJ Booth VIP",
+    "usedOn": [
+      "Private Bookings",
+      "The Venue"
+    ],
+    "positions": {
+      "Private Bookings": 2,
+      "The Venue": 13
+    }
+  },
+  {
+    "key": "zone.dj-booth-vip.text",
+    "group": "VIP Zones · DJ Booth VIP",
+    "label": "Text",
+    "order": 202,
+    "type": "line",
+    "default": "Front-row to the decks and the dance floor.",
+    "usedOn": [
+      "Private Bookings",
+      "The Venue"
+    ],
+    "positions": {
+      "Private Bookings": 3,
+      "The Venue": 14
+    }
+  },
+  {
+    "key": "zone.stage-front.title",
+    "group": "VIP Zones · Stage Front",
+    "label": "Title",
+    "order": 203,
+    "type": "line",
+    "default": "Stage Front",
+    "usedOn": [
+      "Private Bookings",
+      "The Venue"
+    ],
+    "positions": {
+      "Private Bookings": 4,
+      "The Venue": 16
+    }
+  },
+  {
+    "key": "zone.stage-front.text",
+    "group": "VIP Zones · Stage Front",
+    "label": "Text",
+    "order": 204,
+    "type": "line",
+    "default": "Best view of live sets and fire shows.",
+    "usedOn": [
+      "Private Bookings",
+      "The Venue"
+    ],
+    "positions": {
+      "Private Bookings": 5,
+      "The Venue": 17
+    }
+  },
+  {
+    "key": "zone.beachfront-lounge.title",
+    "group": "VIP Zones · Beachfront Lounge",
+    "label": "Title",
+    "order": 205,
+    "type": "line",
+    "default": "Beachfront Lounge",
+    "usedOn": [
+      "Private Bookings",
+      "The Venue"
+    ],
+    "positions": {
+      "Private Bookings": 6,
+      "The Venue": 10
+    }
+  },
+  {
+    "key": "zone.beachfront-lounge.short",
+    "group": "VIP Zones · Beachfront Lounge",
+    "label": "Short text (on cards)",
+    "order": 206,
+    "type": "line",
+    "default": "Toes-in-the-sand seating by the shore.",
+    "usedOn": [
+      "Private Bookings",
+      "The Venue"
+    ],
+    "positions": {
+      "Private Bookings": 7,
+      "The Venue": 18
+    }
+  },
+  {
+    "key": "package.sunset.details",
+    "group": "VIP Bottle Packages · Sunset",
+    "label": "Details",
+    "order": 207,
+    "type": "line",
+    "default": "Up to 4 pax • 1 bottle + 4 mixers",
+    "usedOn": [
+      "Private Bookings"
+    ],
+    "positions": {
+      "Private Bookings": 9
+    }
+  },
+  {
+    "key": "package.champagne.details",
+    "group": "VIP Bottle Packages · Champagne",
+    "label": "Details",
+    "order": 208,
+    "type": "line",
+    "default": "Up to 6 pax • 2 bottles + welcome shots",
+    "usedOn": [
+      "Private Bookings"
+    ],
+    "positions": {
+      "Private Bookings": 12
+    }
+  },
+  {
+    "key": "package.island-king.details",
+    "group": "VIP Bottle Packages · Island King",
+    "label": "Details",
+    "order": 209,
+    "type": "line",
+    "default": "Up to 10 pax • 3 bottles + server",
+    "usedOn": [
+      "Private Bookings"
+    ],
+    "positions": {
+      "Private Bookings": 15
+    }
+  },
+  {
+    "key": "resident-djs.banner.title",
+    "group": "Resident DJs · Page banner",
+    "label": "Title",
+    "order": 210,
+    "type": "line",
+    "default": "Resident DJs & Live Acts",
+    "usedOn": [
+      "Resident DJs"
+    ],
+    "positions": {
+      "Resident DJs": 0
+    }
+  },
+  {
+    "key": "resident-djs.banner.subtitle",
+    "group": "Resident DJs · Page banner",
+    "label": "Subtitle",
+    "order": 211,
+    "type": "line",
+    "default": "The SBC sound archive — resident selectors, live acts and guest headliners.",
+    "usedOn": [
+      "Resident DJs"
+    ],
+    "positions": {
+      "Resident DJs": 1
+    }
+  },
+  {
+    "key": "reviews.banner.title",
+    "group": "Reviews · Page banner",
+    "label": "Title",
+    "order": 212,
+    "type": "line",
+    "default": "Guest Reviews",
+    "usedOn": [
+      "Reviews"
+    ],
+    "positions": {
+      "Reviews": 0
+    }
+  },
+  {
+    "key": "reviews.banner.subtitle",
+    "group": "Reviews · Page banner",
+    "label": "Subtitle",
+    "order": 213,
+    "type": "line",
+    "default": "Guest reviews and island vibes from our party people.",
+    "usedOn": [
+      "Reviews"
+    ],
+    "positions": {
+      "Reviews": 1
+    }
+  },
+  {
+    "key": "reviews.kicker",
+    "group": "Reviews",
+    "label": "Small label above the title",
+    "order": 214,
+    "type": "line",
+    "default": "GUEST REVIEWS",
+    "usedOn": [
+      "Reviews"
+    ],
+    "positions": {
+      "Reviews": 2
+    }
+  },
+  {
+    "key": "reviews.heading",
+    "group": "Reviews",
+    "label": "Heading",
+    "order": 215,
+    "type": "line",
+    "default": "Guest Reviews & Island Vibes",
+    "usedOn": [
+      "Reviews"
+    ],
+    "positions": {
+      "Reviews": 3
+    }
+  },
+  {
+    "key": "reviews.intro",
+    "group": "Reviews",
+    "label": "Intro text",
+    "order": 216,
+    "type": "line",
+    "default": "See what partygoers, VIPs, and travelers say about Siargao Beach Club.",
+    "usedOn": [
+      "Reviews"
+    ],
+    "positions": {
+      "Reviews": 4
+    }
+  },
+  {
+    "key": "reviews.rating",
+    "group": "Reviews",
+    "label": "Rating",
+    "order": 217,
+    "type": "line",
+    "default": "4.9",
+    "usedOn": [
+      "Reviews"
+    ],
+    "positions": {
+      "Reviews": 5
+    }
+  },
+  {
+    "key": "reviews.count",
+    "group": "Reviews",
+    "label": "Count",
+    "order": 218,
+    "type": "line",
+    "default": "250+",
+    "usedOn": [
+      "Reviews"
+    ],
+    "positions": {
+      "Reviews": 6
+    }
+  },
+  {
+    "key": "reviews.count-label",
+    "group": "Reviews",
+    "label": "Count Label",
+    "order": 219,
+    "type": "line",
+    "default": "Google & Guest Reviews",
+    "usedOn": [
+      "Reviews"
+    ],
+    "positions": {
+      "Reviews": 7
+    }
+  },
+  {
+    "key": "specials.banner.title",
+    "group": "Specials · Page banner",
+    "label": "Title",
+    "order": 220,
+    "type": "line",
+    "default": "Specials",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 0
+    }
+  },
+  {
+    "key": "specials.banner.subtitle",
+    "group": "Specials · Page banner",
+    "label": "Subtitle",
+    "order": 221,
+    "type": "line",
+    "default": "Promos and party nights running every week at Siargao Beach Club.",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 1
+    }
+  },
+  {
+    "key": "special.happy-hour.body",
+    "group": "Specials · Happy Hour",
+    "label": "Description",
+    "order": 222,
+    "type": "textarea",
+    "default": "Unlimited Wings / Shrimps during Happy Hour — the best way to kick off the night before the Main Stage heats up.",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 4
+    }
+  },
+  {
+    "key": "special.foam-party.body",
+    "group": "Specials · Foam Party",
+    "label": "Description",
+    "order": 223,
+    "type": "textarea",
+    "default": "Foam Showers at 11:00PM every Tuesday and Saturday. Bring your crew, get soaked and dance until late.",
+    "usedOn": [
+      "Specials",
+      "Event Pages"
+    ],
+    "positions": {
+      "Specials": 7,
+      "Event Pages": 1
+    }
+  },
+  {
+    "key": "special.locals-night.body",
+    "group": "Specials · Locals Night",
+    "label": "Description",
+    "order": 224,
+    "type": "textarea",
+    "default": "Free Entrance for Siargao-nons. Our thank-you to the island community that keeps the vibe alive.",
+    "usedOn": [
+      "Specials",
+      "Event Pages"
+    ],
+    "positions": {
+      "Specials": 10,
+      "Event Pages": 2
+    }
+  },
+  {
+    "key": "special.midweek.body",
+    "group": "Specials · Midweek",
+    "label": "Description",
+    "order": 225,
+    "type": "line",
+    "default": "Drink Promos All Night — the perfect excuse to break up the week.",
+    "usedOn": [
+      "Specials",
+      "Event Pages"
+    ],
+    "positions": {
+      "Specials": 13,
+      "Event Pages": 1
+    }
+  },
+  {
+    "key": "special.ladies-night.body",
+    "group": "Specials · Ladies Night",
+    "label": "Description",
+    "order": 226,
+    "type": "line",
+    "default": "Free Drink for the Ladies. Close out the weekend in style.",
+    "usedOn": [
+      "Specials",
+      "Event Pages"
+    ],
+    "positions": {
+      "Specials": 16,
+      "Event Pages": 1
+    }
+  },
+  {
+    "key": "hours.weekdays.days",
+    "group": "Opening Hours · Weekdays",
+    "label": "Days",
+    "order": 227,
+    "type": "line",
+    "default": "Sun–Thu",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 17
+    }
+  },
+  {
+    "key": "hours.weekdays.time",
+    "group": "Opening Hours · Weekdays",
+    "label": "Hours",
+    "order": 228,
+    "type": "line",
+    "default": "4:00 PM til 2:00 AM",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 18
+    }
+  },
+  {
+    "key": "hours.weekend.days",
+    "group": "Opening Hours · Weekend",
+    "label": "Days",
+    "order": 229,
+    "type": "line",
+    "default": "Fri–Sat",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 19
+    }
+  },
+  {
+    "key": "hours.weekend.time",
+    "group": "Opening Hours · Weekend",
+    "label": "Hours",
+    "order": 230,
+    "type": "line",
+    "default": "10:00 AM til 2:00 AM",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 20
+    }
+  },
+  {
+    "key": "specials.tile.stage-label",
+    "group": "Specials · Tile",
+    "label": "Stage Label",
+    "order": 231,
+    "type": "line",
+    "default": "Main Stage",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 21
+    }
+  },
+  {
+    "key": "specials.tile.stage-text",
+    "group": "Specials · Tile",
+    "label": "Stage Text",
+    "order": 232,
+    "type": "line",
+    "default": "Band/DJs ·",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 22
+    }
+  },
+  {
+    "key": "specials.tile.bar-label",
+    "group": "Specials · Tile",
+    "label": "Bar Label",
+    "order": 233,
+    "type": "line",
+    "default": "Red Bar",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 23
+    }
+  },
+  {
+    "key": "specials.tile.bar-text",
+    "group": "Specials · Tile",
+    "label": "Bar Text",
+    "order": 234,
+    "type": "line",
+    "default": "After Party",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 24
+    }
+  },
+  {
+    "key": "specials.tile.shows-label",
+    "group": "Specials · Tile",
+    "label": "Shows Label",
+    "order": 235,
+    "type": "line",
+    "default": "Special Shows",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 25
+    }
+  },
+  {
+    "key": "specials.tile.shows-text",
+    "group": "Specials · Tile",
+    "label": "Shows Text",
+    "order": 236,
+    "type": "line",
+    "default": "Firedancers",
+    "usedOn": [
+      "Specials"
+    ],
+    "positions": {
+      "Specials": 26
+    }
+  },
+  {
+    "key": "note.door-fee",
+    "group": "Notes",
+    "label": "Door fee note",
+    "order": 237,
+    "type": "line",
+    "default": "Door Fee Applies",
+    "usedOn": [
+      "Specials",
+      "Upcoming Events",
+      "Event Pages"
+    ],
+    "positions": {
+      "Specials": 27,
+      "Upcoming Events": 23,
+      "Event Pages": 4
+    }
+  },
+  {
+    "key": "terms.banner.title",
+    "group": "Terms & Conditions · Page banner",
+    "label": "Title",
+    "order": 238,
+    "type": "line",
+    "default": "Terms & Conditions",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 0
+    }
+  },
+  {
+    "key": "terms.banner.subtitle",
+    "group": "Terms & Conditions · Page banner",
+    "label": "Subtitle",
+    "order": 239,
+    "type": "line",
+    "default": "The rules for using this website, booking with us and partying with us.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 1
+    }
+  },
+  {
+    "key": "terms.updated",
+    "group": "Terms & Conditions page",
+    "label": "Updated",
+    "order": 240,
+    "type": "line",
+    "default": "Last updated: November 3, 2026",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 2
+    }
+  },
+  {
+    "key": "terms.about",
+    "group": "Terms & Conditions page",
+    "label": "About",
+    "order": 241,
+    "type": "textarea",
+    "default": "These terms apply when you use this website or book with Siargao Beach Club (\"SBC\", \"we\", \"us\"). By using the website or making a booking, you agree to them. Please also read our Privacy Policy, which explains how we handle your personal information.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 3
+    }
+  },
+  {
+    "key": "terms.using",
+    "group": "Terms & Conditions page",
+    "label": "Using",
+    "order": 242,
+    "type": "textarea",
+    "default": "Use this website only for lawful purposes. Do not submit false bookings or reviews, try to break or overload the website, or access areas that are not meant for the public. We may block access or remove content that breaks these rules.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 4
+    }
+  },
+  {
+    "key": "terms.booking-request",
+    "group": "Terms & Conditions page",
+    "label": "Booking Request",
+    "order": 243,
+    "type": "textarea",
+    "default": "Sending the booking form is a request, not a confirmed reservation. Your table is confirmed only after our team contacts you and receives your deposit.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 5
+    }
+  },
+  {
+    "key": "terms.booking-minimum",
+    "group": "Terms & Conditions page",
+    "label": "Booking Minimum",
+    "order": 244,
+    "type": "textarea",
+    "default": "Each VIP package has a minimum spend, shown on the Private Bookings page and in the VIP Table Terms.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 9
+    }
+  },
+  {
+    "key": "terms.booking-official",
+    "group": "Terms & Conditions page",
+    "label": "Booking Official",
+    "order": 245,
+    "type": "textarea",
+    "default": "Only bookings made through this website, our official social media pages, phone number or WhatsApp are valid. We are not responsible for bookings bought from third parties.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 10
+    }
+  },
+  {
+    "key": "terms.entry-fee",
+    "group": "Terms & Conditions page",
+    "label": "Entry Fee",
+    "order": 246,
+    "type": "textarea",
+    "default": "A door fee may apply on some nights. Our full house rules are on the FAQ & House Rules page.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 13
+    }
+  },
+  {
+    "key": "terms.events",
+    "group": "Terms & Conditions page",
+    "label": "Events",
+    "order": 247,
+    "type": "textarea",
+    "default": "Events, DJ line-ups, start times, menus, prices and promos shown on this website may change without notice, for example because of weather or artist availability. Specials cannot be combined unless we say so. If we have to cancel a night you booked, we will offer you another date or refund your deposit.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 14
+    }
+  },
+  {
+    "key": "terms.reviews",
+    "group": "Terms & Conditions page",
+    "label": "Reviews",
+    "order": 248,
+    "type": "textarea",
+    "default": "When you submit a review, you confirm it is your own honest experience, and you allow us to show it, together with the name you entered, on this website. We may shorten, hide or remove reviews that are abusive, unlawful, off-topic or clearly not genuine.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 15
+    }
+  },
+  {
+    "key": "terms.photos",
+    "group": "Terms & Conditions page",
+    "label": "Photos",
+    "order": 249,
+    "type": "textarea",
+    "default": "Our team may take photos and videos at events for our website and social media. If you prefer not to appear, tell our staff on the night or contact us afterwards and we will remove you from published content where we reasonably can.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 16
+    }
+  },
+  {
+    "key": "terms.ip",
+    "group": "Terms & Conditions page",
+    "label": "Ip",
+    "order": 250,
+    "type": "textarea",
+    "default": "The Siargao Beach Club name, logo, photos, videos and text on this website belong to SBC or are used with permission. Do not copy or reuse them for commercial purposes without our written consent.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 17
+    }
+  },
+  {
+    "key": "terms.liability",
+    "group": "Terms & Conditions page",
+    "label": "Liability",
+    "order": 251,
+    "type": "textarea",
+    "default": "We work to keep this website accurate and available, but we cannot promise it will always be error-free or online. As far as the law allows, SBC is not liable for indirect losses arising from your use of the website. Nothing in these terms limits your rights under the Consumer Act of the Philippines or any liability that cannot be excluded by law.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 18
+    }
+  },
+  {
+    "key": "terms.law",
+    "group": "Terms & Conditions page",
+    "label": "Law",
+    "order": 252,
+    "type": "textarea",
+    "default": "These terms are governed by the laws of the Republic of the Philippines. We may update them from time to time; the latest version is always on this page.",
+    "usedOn": [
+      "Terms & Conditions"
+    ],
+    "positions": {
+      "Terms & Conditions": 19
+    }
+  },
+  {
+    "key": "upcoming-events.banner.title",
+    "group": "Upcoming Events · Page banner",
+    "label": "Title",
+    "order": 253,
+    "type": "line",
+    "default": "Upcoming Events",
+    "usedOn": [
+      "Upcoming Events"
+    ],
+    "positions": {
+      "Upcoming Events": 0
+    }
+  },
+  {
+    "key": "upcoming-events.banner.subtitle",
+    "group": "Upcoming Events · Page banner",
+    "label": "Subtitle",
+    "order": 254,
+    "type": "line",
+    "default": "Different vibes, same island energy. A new party every night of the week.",
+    "usedOn": [
+      "Upcoming Events"
+    ],
+    "positions": {
+      "Upcoming Events": 1
+    }
+  },
+  {
+    "key": "venue.banner.title",
+    "group": "The Venue · Page banner",
+    "label": "Title",
+    "order": 255,
+    "type": "line",
+    "default": "The Venue",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 0
+    }
+  },
+  {
+    "key": "venue.banner.subtitle",
+    "group": "The Venue · Page banner",
+    "label": "Subtitle",
+    "order": 256,
+    "type": "textarea",
+    "default": "Two stages, a beachfront lounge and VIP zones — every corner of Siargao Beach Club is built for the party.",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 1
+    }
+  },
+  {
+    "key": "venue.main-stage.kicker",
+    "group": "The Venue · Main Stage",
+    "label": "Small label above the title",
+    "order": 257,
+    "type": "line",
+    "default": "Band / DJs",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 2
+    }
+  },
+  {
+    "key": "venue.main-stage.title",
+    "group": "The Venue · Main Stage",
+    "label": "Title",
+    "order": 258,
+    "type": "line",
+    "default": "Main Stage",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 3
+    }
+  },
+  {
+    "key": "venue.main-stage.p1",
+    "group": "The Venue · Main Stage",
+    "label": "Paragraph 1",
+    "order": 259,
+    "type": "textarea",
+    "default": "From local talents to special guests, our stage brings the island to life with epic performances — live bands, DJ sets and firedancers.",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 4
+    }
+  },
+  {
+    "key": "venue.main-stage.p2",
+    "group": "The Venue · Main Stage",
+    "label": "Paragraph 2",
+    "order": 260,
+    "type": "textarea",
+    "default": "Feel the beat, dance under the stars, and experience the best DJs and live performances in Siargao.",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 5
+    }
+  },
+  {
+    "key": "venue.red-bar.kicker",
+    "group": "The Venue · Red Bar",
+    "label": "Small label above the title",
+    "order": 261,
+    "type": "line",
+    "default": "After Party",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 6
+    }
+  },
+  {
+    "key": "venue.red-bar.title",
+    "group": "The Venue · Red Bar",
+    "label": "Title",
+    "order": 262,
+    "type": "line",
+    "default": "Red Bar",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 7
+    }
+  },
+  {
+    "key": "venue.red-bar.text",
+    "group": "The Venue · Red Bar",
+    "label": "Text",
+    "order": 263,
+    "type": "line",
+    "default": "When the Main Stage winds down, the Red Bar keeps the after party going until close.",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 8
+    }
+  },
+  {
+    "key": "venue.beachfront-lounge.kicker",
+    "group": "The Venue · Beachfront Lounge",
+    "label": "Small label above the title",
+    "order": 264,
+    "type": "line",
+    "default": "VIP Zone",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 9
+    }
+  },
+  {
+    "key": "venue.beachfront-lounge.text",
+    "group": "The Venue · Beachfront Lounge",
+    "label": "Text",
+    "order": 265,
+    "type": "textarea",
+    "default": "Toes-in-the-sand seating by the shore. Savor delicious food, refreshing cocktails, and tropical drinks while enjoying the ocean breeze.",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 11
+    }
+  },
+  {
+    "key": "venue.dj-booth-vip.kicker",
+    "group": "The Venue · DJ Booth VIP",
+    "label": "Small label above the title",
+    "order": 266,
+    "type": "line",
+    "default": "VIP Zone",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 12
+    }
+  },
+  {
+    "key": "venue.stage-front.kicker",
+    "group": "The Venue · Stage Front",
+    "label": "Small label above the title",
+    "order": 267,
+    "type": "line",
+    "default": "VIP Zone",
+    "usedOn": [
+      "The Venue"
+    ],
+    "positions": {
+      "The Venue": 15
+    }
+  },
+  {
+    "key": "video-gallery.banner.title",
+    "group": "Video Gallery · Page banner",
+    "label": "Title",
+    "order": 268,
+    "type": "line",
+    "default": "Video Gallery",
+    "usedOn": [
+      "Video Gallery"
+    ],
+    "positions": {
+      "Video Gallery": 0
+    }
+  },
+  {
+    "key": "video-gallery.banner.subtitle",
+    "group": "Video Gallery · Page banner",
+    "label": "Subtitle",
+    "order": 269,
+    "type": "line",
+    "default": "Foam, fire dancers and the island crowd — see what a night at SBC looks like.",
+    "usedOn": [
+      "Video Gallery"
+    ],
+    "positions": {
+      "Video Gallery": 1
+    }
+  }
+]

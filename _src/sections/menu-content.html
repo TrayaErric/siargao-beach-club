@@ -1,0 +1,100 @@
+<div class="px-5 sm:px-8 py-6">
+
+      <!-- Tab Buttons -->
+      <div class="flex flex-wrap items-center gap-2 mb-6">
+        <button type="button" class="menu-tab-btn active px-4 py-2.5 rounded-full text-xs font-semibold border border-gold bg-gold text-night-deep transition inline-flex items-center gap-1.5" data-tab="spirits">
+          <i data-lucide="wine" class="w-3.5 h-3.5"></i> Champagnes & Spirits
+        </button>
+        <button type="button" class="menu-tab-btn px-4 py-2.5 rounded-full text-xs font-semibold border border-night-line text-slate-300 hover:border-gold hover:text-gold transition inline-flex items-center gap-1.5" data-tab="cocktails">
+          <i data-lucide="martini" class="w-3.5 h-3.5"></i> Signature Cocktails
+        </button>
+        <button type="button" class="menu-tab-btn px-4 py-2.5 rounded-full text-xs font-semibold border border-night-line text-slate-300 hover:border-gold hover:text-gold transition inline-flex items-center gap-1.5" data-tab="eats">
+          <i data-lucide="utensils" class="w-3.5 h-3.5"></i> Island Eats
+        </button>
+      </div>
+
+      <!-- Panel: Champagnes & Spirits -->
+      <div class="menu-tab-panel" data-tab-panel="spirits">
+
+        <!-- VIP Table Price Estimator & Calculator -->
+        <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 mb-6">
+          <div class="flex items-center justify-between gap-3 mb-3">
+            <h4 class="font-display font-bold text-white text-sm flex items-center gap-2">
+              <i data-lucide="calculator" class="w-4 h-4 text-gold"></i> VIP Table Price Estimator
+            </h4>
+            <span class="text-gold font-semibold text-xs shrink-0"><span id="vip-estimator-guests">2</span> Guests</span>
+          </div>
+          <input type="range" id="vip-estimator-slider" min="1" max="15" value="2" step="1" class="w-full h-2 rounded-full appearance-none bg-white/10 accent-gold cursor-pointer">
+          <div class="flex justify-between text-[10px] text-white/35 mt-1.5 mb-4">
+            <span>1 guest</span>
+            <span>15 guests</span>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+              <p class="text-slate-400 text-[9px] font-semibold tracking-[0.2em] uppercase mb-1">Recommended Zone</p>
+              <p id="vip-estimator-zone" class="text-gold font-display font-bold text-sm leading-tight">Sunset Lounge</p>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+              <p class="text-slate-400 text-[9px] font-semibold tracking-[0.2em] uppercase mb-1">Minimum Spend</p>
+              <p id="vip-estimator-price" class="text-gold font-display font-black text-lg leading-tight">₱3,500</p>
+            </div>
+          </div>
+          <button type="button" onclick="openModal('modal-booking');" class="mt-4 w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-amber-400 to-amber-600 text-night-deep font-bold text-xs px-5 py-2.5 rounded-full hover:brightness-110 transition">
+            Reserve This Zone <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-4 mb-6">
+          <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 flex flex-col hover:border-amber-500/40 transition">
+            <span class="text-lg mb-2">🌅</span>
+            <h4 class="font-display font-bold text-white text-sm mb-1">{{t package.sunset.name}}Sunset Lounge{{/t}}</h4>
+            <p class="text-slate-400 text-[11px] mb-4 flex-1">{{t package.sunset.menu-details}}Up to 4 pax · 1 bottle (rum/vodka) + 4 mixers{{/t}}</p>
+            <p class="text-gold font-display font-black text-2xl leading-none">{{t package.sunset.price}}₱3,500{{/t}}</p>
+          </div>
+          <div class="primary-card-glow relative bg-white/5 backdrop-blur-md border border-gold/40 rounded-2xl p-5 flex flex-col hover:border-amber-500/40 transition">
+            <span class="absolute -top-2.5 left-5 bg-gold text-night-deep text-[9px] font-bold tracking-wide px-2.5 py-0.5 rounded-full">MOST POPULAR</span>
+            <span class="text-lg mb-2">🍾</span>
+            <h4 class="font-display font-bold text-white text-sm mb-1">{{t package.champagne.name}}Champagne Showers{{/t}}</h4>
+            <p class="text-slate-400 text-[11px] mb-4 flex-1">{{t package.champagne.menu-details}}Up to 6 pax · 2 bottles (champagne/prosecco) + welcome shots{{/t}}</p>
+            <p class="text-gold font-display font-black text-2xl leading-none">{{t package.champagne.price}}₱6,500{{/t}}</p>
+          </div>
+          <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-5 flex flex-col hover:border-amber-500/40 transition">
+            <span class="text-lg mb-2">👑</span>
+            <h4 class="font-display font-bold text-white text-sm mb-1">{{t package.island-king.menu-name}}Island King{{/t}}</h4>
+            <p class="text-slate-400 text-[11px] mb-4 flex-1">{{t package.island-king.menu-details}}Up to 10 pax · 3 premium bottles + dedicated server{{/t}}</p>
+            <p class="text-gold font-display font-black text-2xl leading-none">{{t package.island-king.price}}₱10,000{{/t}}</p>
+          </div>
+        </div>
+
+        <p class="text-slate-400 text-[11px] tracking-[0.2em] mb-3 uppercase">By the Bottle</p>
+        <div class="grid sm:grid-cols-2 gap-3 mb-6">
+          {{render menu-bottles}}
+        </div>
+
+        <button type="button" onclick="openModal('modal-booking');" class="inline-flex items-center gap-2 text-xs text-gold font-semibold border border-gold rounded-full px-5 py-2.5 hover:bg-gold hover:text-night-deep transition">
+          <i data-lucide="crown" class="w-3.5 h-3.5"></i> Reserve a VIP Table
+        </button>
+      </div>
+
+      <!-- Panel: Signature Cocktails -->
+      <div class="menu-tab-panel hidden" data-tab-panel="cocktails">
+        <div class="grid sm:grid-cols-2 gap-3">
+          {{render menu-cocktails}}
+        </div>
+      </div>
+
+      <!-- Panel: Island Eats -->
+      <div class="menu-tab-panel hidden" data-tab-panel="eats">
+        <div class="primary-card-glow relative bg-white/5 backdrop-blur-md border border-gold/40 rounded-2xl p-5 flex items-center justify-between gap-4 mb-4">
+          <div>
+            <span class="inline-block bg-gold text-night-deep text-[9px] font-bold tracking-wide px-2.5 py-0.5 rounded-full mb-2">HAPPY HOUR</span>
+            <h4 class="font-display font-bold text-white text-base mb-1">Unlimited Wings & Shrimps</h4>
+            <p class="text-slate-400 text-xs">All-you-can-eat platter, perfect for sharing with the barkada</p>
+          </div>
+          <p class="text-gold font-display font-black text-3xl leading-none shrink-0">₱418<span class="block text-slate-400 text-[10px] font-normal mt-1">per head</span></p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          {{render menu-food}}
+        </div>
+      </div>
+</div>

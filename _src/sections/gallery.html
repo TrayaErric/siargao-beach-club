@@ -1,0 +1,57 @@
+<section id="gallery" class="relative py-16 sm:py-24 bg-night-deep overflow-hidden scroll-mt-24">
+  <i data-lucide="palmtree" class="absolute -left-10 top-10 w-56 h-56 text-white/5 -rotate-12 pointer-events-none"></i>
+
+  <div class="max-w-7xl mx-auto px-5 md:px-8 relative z-10">
+
+    <div class="max-w-xl mx-auto text-center mb-14">
+      <p class="text-gold font-semibold tracking-[0.3em] text-xs mb-3">{{t gallery.kicker}}GALLERY{{/t}}</p>
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-white leading-tight mb-5">
+        {{t gallery.heading}}Moments at Siargao Beach Club{{/t}}
+      </h2>
+      <p class="text-slate-300 text-sm leading-relaxed">
+        {{t gallery.intro}}Good music. Great people. Unforgettable moments. Browse our party event albums below.{{/t}}
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      {{render gallery-albums}}
+
+    </div>
+
+    <!-- Party Vibe Moments strip (click to enlarge) -->
+    <div class="mt-10">
+      <p class="text-center text-slate-400 text-xs tracking-[0.2em] mb-4">{{t gallery.photos-label}}MORE PARTY VIBE MOMENTS · TAP TO ENLARGE{{/t}}</p>
+      <div class="grid grid-cols-3 gap-3 sm:gap-4 max-w-2xl mx-auto">
+        <div class="gallery-photo hover-lift-neon group relative cursor-pointer aspect-square rounded-xl overflow-hidden border border-transparent" data-src="media/gallery-gallery-photo-1.jpg">
+          <div class="absolute inset-0 bg-cover-dark" style="background-image:url('media/gallery-gallery-photo-1.jpg');"></div>
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition flex items-center justify-center">
+            <i data-lucide="expand" class="w-5 h-5 text-white opacity-0 group-hover:opacity-100 transition"></i>
+          </div>
+        </div>
+        <div class="gallery-photo hover-lift-neon group relative cursor-pointer aspect-square rounded-xl overflow-hidden border border-transparent" data-src="media/gallery-gallery-photo-2.jpg">
+          <div class="absolute inset-0 bg-cover-dark" style="background-image:url('media/gallery-gallery-photo-2.jpg');"></div>
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition flex items-center justify-center">
+            <i data-lucide="expand" class="w-5 h-5 text-white opacity-0 group-hover:opacity-100 transition"></i>
+          </div>
+        </div>
+        <div class="gallery-photo hover-lift-neon group relative cursor-pointer aspect-square rounded-xl overflow-hidden border border-transparent" data-src="media/gallery-gallery-photo-3.jpg">
+          <div class="absolute inset-0 bg-cover-dark" style="background-image:url('media/gallery-gallery-photo-3.jpg');"></div>
+          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition flex items-center justify-center">
+            <i data-lucide="expand" class="w-5 h-5 text-white opacity-0 group-hover:opacity-100 transition"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Find Your Photos CTA Banner -->
+    <div class="mt-10 flex flex-col md:flex-row items-center justify-between gap-5 bg-night-card border border-gold/30 rounded-2xl px-6 md:px-8 py-6 text-center md:text-left">
+      <p class="text-white/85 text-sm md:text-base leading-relaxed">
+        {{t gallery.albums-note}}📸 Were you at SBC last night? Find your high-res party photos in our Facebook Albums!{{/t}}
+      </p>
+      <a href="{{set social.albums}}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-2 bg-gradient-to-r from-amber-400 to-amber-600 text-night-deep font-semibold text-sm px-6 py-3 rounded-full hover:brightness-110 transition whitespace-nowrap">
+        View All Facebook Albums <i data-lucide="external-link" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </div>
+</section>

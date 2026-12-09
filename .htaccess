@@ -1,0 +1,27 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# Old .html links (bookmarks, shared links) go to the PHP pages.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # /admin.php is a common guess for the admin panel; send it to /admin/.
+  RewriteCond %{REQUEST_URI} ^(.*/)admin\.php$ [NC]
+  RewriteRule ^admin\.php$ %1admin/ [R=301,L,NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_URI} ^(.*)\.html$
+  RewriteRule ^[\w-]+\.html$ %1.php [R=301,L]
+</IfModule>
+
+# Build sources, tools, config and private data are not part of the public website.
+RedirectMatch 404 (?i)/(_src|tools|data|config|includes|database)(/|$)
+RedirectMatch 404 (?i)/(build\.js|vercel\.json|\.vercelignore|\.gitignore)$
+RedirectMatch 404 /\.git(/|$)
+
+<IfModule mod_headers.c>
+  # Anti-framing everywhere except local development, so dev preview panes can show the site.
+  <If "%{HTTP_HOST} !~ /^(localhost|127\.0\.0\.1)(:\d+)?$/">
+    Header always set X-Frame-Options "DENY"
+  </If>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

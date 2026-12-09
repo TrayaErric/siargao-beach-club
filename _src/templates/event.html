@@ -1,0 +1,60 @@
+---
+title: <?= t_raw('event.{{key}}.title') ?> · {{Day}} Night | Siargao Beach Club
+description: <?= t_raw('event.{{key}}.desc') ?> — every {{Day}} night at Siargao Beach Club, Tourism Road, General Luna, Siargao. See the DJ line-up and book a VIP table.
+page: upcoming-events
+---
+<!-- Generated from _src/templates/event.html by build.js — one page per weekly night. -->
+<section class="page-hero event-hero">
+  <div class="page-hero-img" style="background-image:url('media/{{photo}}.jpg');"></div>
+  <div class="relative z-10 max-w-[1440px] mx-auto px-5 md:px-10 w-full">
+    <nav aria-label="Breadcrumb" class="page-hero-crumbs"><a href="index.html">Home</a><span>/</span><a href="upcoming-events.html">Upcoming Events</a><span>/</span><span>{{Day}}</span></nav>
+    <p class="kicker">Every {{Day}}</p>
+    <h1 class="page-hero-title">{{tt event.{{key}}.title}}</h1>
+    <p class="page-hero-sub">{{tt event.{{key}}.desc}}</p>
+  </div>
+</section>
+
+<section class="bg-black py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10 grid lg:grid-cols-3 gap-10 lg:gap-14">
+
+    <div class="lg:col-span-2">
+      <div class="prose-sbc">
+        {{#special}}<p>{{tt special.{{special}}.body}}</p>{{/special}}
+        <p>Join us every {{Day}} at Siargao Beach Club on Tourism Road, General Luna. Expect DJ sets on the main stage, cold drinks at the Red Bar and the island crowd dancing till late.</p>
+      </div>
+
+      <div class="section-head text-white mt-12">
+        <h2 class="section-title">{{Day}} Line-up</h2>
+        <a href="resident-djs.html" class="hidden sm:inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider hover:text-gold transition">All Resident DJs <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+      </div>
+      {{render event-lineup {{day}}}}
+    </div>
+
+    <aside class="event-aside">
+      <div class="event-aside-card">
+        <p class="kicker">Next party</p>
+        <p class="event-next-date">{{render event-next-date {{day}}}}</p>
+        <ul class="event-facts">
+          <li><i data-lucide="clock" class="w-4 h-4 text-gold shrink-0"></i><span>{{tt event.{{key}}.when}}</span></li>
+          <li><i data-lucide="map-pin" class="w-4 h-4 text-gold shrink-0"></i><span>Tourism Road, Purok 3, General Luna, Siargao</span></li>
+          <li><i data-lucide="ticket" class="w-4 h-4 text-gold shrink-0"></i><span>{{tt note.door-fee}} · 18+ with valid ID</span></li>
+        </ul>
+        <button type="button" class="book-event-btn btn-finns w-full text-sm px-6 py-3.5 mt-6" data-event="{{Day}} — {{raw event.{{key}}.title}}">Book a VIP Table</button>
+        <a href="packages.html" class="btn-finns-alt block text-center w-full text-sm px-6 py-3.5 mt-3">See VIP Packages</a>
+        <a href="https://wa.me/{{set contact.whatsapp}}" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-white/70 hover:text-gold transition">Questions? WhatsApp us <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="bg-night py-12 md:py-16 border-t border-white/10">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head text-white">
+      <h2 class="section-title">Every Night at SBC</h2>
+      <a href="upcoming-events.html" class="hidden sm:inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider hover:text-gold transition">Full Schedule <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+    </div>
+    <nav aria-label="Other nights" class="event-nights">
+      {{nights}}
+    </nav>
+  </div>
+</section>

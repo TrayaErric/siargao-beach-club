@@ -1,0 +1,63 @@
+---
+title: VIP & Party Packages | Siargao Beach Club
+description: VIP bottle packages and party packages at Siargao Beach Club, General Luna, Siargao — Sunset Lounge, Champagne Showers, The Island King and more.
+page: private-bookings
+---
+{{hero Packages | media/private-bookings-banner.jpg | Bottles, tables and celebrations — pick a package and we'll set up the rest.}}
+
+<section id="vip-packages" class="section-light py-14 md:py-20 scroll-mt-24">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head"><h2 class="section-title">VIP Bottle Packages</h2></div>
+    <div class="grid md:grid-cols-3 gap-4">
+      <div id="package-sunset" class="package-card text-white scroll-mt-24">
+        <p class="text-3xl">🌅</p>
+        <h3 class="special-card-title mt-3">{{t package.sunset.name}}Sunset Lounge{{/t}}</h3>
+        <p class="text-white/60 text-sm mt-2">{{t package.sunset.menu-details}}Up to 4 pax · 1 bottle (rum/vodka) + 4 mixers{{/t}}</p>
+        <p class="package-price mt-6">{{t package.sunset.price}}₱3,500{{/t}}</p>
+        <p class="text-white/40 text-xs mt-1">Minimum spend, consumable on bottles &amp; food</p>
+        <button type="button" data-book-package="Sunset Lounge Package" class="btn-finns-alt mt-6 text-sm px-6 py-3">Reserve</button>
+      </div>
+      <div id="package-champagne" class="package-card featured text-white relative scroll-mt-24">
+        <span class="absolute -top-3 left-6 bg-gold text-black text-[10px] font-black uppercase tracking-wider px-3 py-1">Most Popular</span>
+        <p class="text-3xl">🍾</p>
+        <h3 class="special-card-title mt-3">{{t package.champagne.name}}Champagne Showers{{/t}}</h3>
+        <p class="text-white/60 text-sm mt-2">{{t package.champagne.menu-details}}Up to 6 pax · 2 bottles (champagne/prosecco) + welcome shots{{/t}}</p>
+        <p class="package-price mt-6">{{t package.champagne.price}}₱6,500{{/t}}</p>
+        <p class="text-white/40 text-xs mt-1">Minimum spend, consumable on bottles &amp; food</p>
+        <button type="button" data-book-package="Champagne Showers" class="btn-finns mt-6 text-sm px-6 py-3">Reserve</button>
+      </div>
+      <div id="package-island-king" class="package-card text-white scroll-mt-24">
+        <p class="text-3xl">👑</p>
+        <h3 class="special-card-title mt-3">{{t package.island-king.name}}The Island King{{/t}}</h3>
+        <p class="text-white/60 text-sm mt-2">{{t package.island-king.menu-details}}Up to 10 pax · 3 premium bottles + dedicated server{{/t}}</p>
+        <p class="package-price mt-6">{{t package.island-king.price}}₱10,000{{/t}}</p>
+        <p class="text-white/40 text-xs mt-1">Minimum spend, consumable on bottles &amp; food</p>
+        <button type="button" data-book-package="The Island King Package" class="btn-finns-alt mt-6 text-sm px-6 py-3">Reserve</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{render package-cards}}
+
+<section class="bg-night py-14 md:py-20 border-t border-white/10">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10 grid md:grid-cols-3 gap-4">
+    <div class="info-tile flex-col items-start">
+      <span class="info-tile-label">How to book</span>
+      <span>Send a request with the booking form. Our team contacts you to confirm your table and date.</span>
+    </div>
+    <div class="info-tile flex-col items-start">
+      <span class="info-tile-label">Deposit</span>
+      <span>{{t vip-terms.deposit}}A 50% deposit via GCash or bank transfer confirms your date and table zone.{{/t}}</span>
+    </div>
+    <div class="info-tile flex-col items-start">
+      <span class="info-tile-label">Something special?</span>
+      <span>Birthdays, bachelorettes, big groups — <a href="https://wa.me/{{set contact.whatsapp}}?text=Hi%20Siargao%20Beach%20Club!%20I'd%20like%20to%20ask%20about%20a%20package." target="_blank" rel="noopener noreferrer" class="text-gold underline">message us on WhatsApp</a> and we'll build a package for you.</span>
+    </div>
+  </div>
+  <p class="mt-8 text-center text-sm text-white/60">
+    Read the <button type="button" data-open-modal="modal-vip-terms" class="underline text-gold">VIP Table Terms</button> ·
+    <a href="private-bookings.html#vip-zones" class="underline text-gold">See the VIP zones</a> ·
+    <a href="menus.html" class="underline text-gold">Full drinks menu</a>
+  </p>
+</section>

@@ -1,0 +1,4 @@
+# Only the form endpoints are public; the shared helper file is include-only.
+<Files "common.php">
+  Require all denied
+</Files>

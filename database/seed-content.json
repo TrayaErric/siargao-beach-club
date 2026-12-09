@@ -1,0 +1,232 @@
+{
+  "faq": [
+    {
+      "tag": "ENTRANCE FEE",
+      "question": "Is there an entrance fee?",
+      "answer": "Entrance is free most nights. Special events like fire shows and guest DJ nights may carry a minimal door charge — we'll always post it on our socials ahead of the event. VIP table guests skip the door charge entirely."
+    },
+    {
+      "tag": "DRESS CODE",
+      "question": "What is your dress code policy?",
+      "answer": "Beach casual is welcome, but we like to keep it stylish after dark. Sandals and slippers are fine — just skip swimwear-only outfits, wet clothes, and muddy footwear indoors."
+    },
+    {
+      "tag": "PAYMENT METHODS",
+      "question": "What payment methods do you accept?",
+      "answer": "We accept cash (PHP), GCash, and major credit and debit cards at the bar and for table service. VIP reservation deposits can be paid via GCash or bank transfer. Signal may be patchy on the island, so we recommend bringing some cash as a backup."
+    },
+    {
+      "tag": "AGE POLICY · 18+",
+      "question": "Is there an age requirement?",
+      "answer": "Siargao Beach Club is strictly 18+ after 8:00 PM — a valid government-issued ID (passport, driver's license, or national ID) is required at the door, no exceptions even with parental consent."
+    },
+    {
+      "tag": "TABLE MINIMUM SPEND",
+      "question": "Is there a minimum spend for VIP tables?",
+      "answer": "Yes — VIP tables carry a minimum consumable spend by zone: Sunset Lounge ₱3,500 · Champagne Showers ₱6,500 · Island King ₱10,000. This covers your bottle service package and reserved seating for the night."
+    },
+    {
+      "tag": "VIP RESERVATIONS",
+      "question": "How do I confirm a VIP table booking?",
+      "answer": "A 50% deposit via GCash or bank transfer confirms your reservation date and table zone (DJ Booth, Stage Front, or Beachfront Lounge). Deposits are fully deductible from your final bill and non-refundable within 24 hours of your reservation date."
+    },
+    {
+      "tag": "HOURS",
+      "question": "What are your operating hours?",
+      "answer": "We're open daily from 4:00 PM to 2:00 AM. Kitchen and full bar service run until closing, with the dance floor and fire shows heating up after 9:00 PM."
+    },
+    {
+      "tag": "LOCATION",
+      "question": "Where are you located?",
+      "answer": "We're right at Cloud 9, along Tourism Road, Purok 3, General Luna, Siargao — about a 5-minute tuk-tuk ride from the Cloud 9 boardwalk. Look for the glowing palm-tree signage right on the beach."
+    }
+  ],
+  "menu": [
+    {
+      "category": "Bottles",
+      "name": "Moët & Chandon Champagne",
+      "price": "₱4,500",
+      "description": ""
+    },
+    {
+      "category": "Bottles",
+      "name": "Veuve Clicquot",
+      "price": "₱6,800",
+      "description": ""
+    },
+    {
+      "category": "Bottles",
+      "name": "Chivas Regal 12yr",
+      "price": "₱3,200",
+      "description": ""
+    },
+    {
+      "category": "Bottles",
+      "name": "Absolut Vodka",
+      "price": "₱2,200",
+      "description": ""
+    },
+    {
+      "category": "Bottles",
+      "name": "Jack Daniel's",
+      "price": "₱2,500",
+      "description": ""
+    },
+    {
+      "category": "Bottles",
+      "name": "Don Papa Rum",
+      "price": "₱1,800",
+      "description": ""
+    },
+    {
+      "category": "Cocktails",
+      "name": "Siargao Sunset",
+      "price": "₱280",
+      "description": ""
+    },
+    {
+      "category": "Cocktails",
+      "name": "Cloud 9 Mule",
+      "price": "₱260",
+      "description": ""
+    },
+    {
+      "category": "Cocktails",
+      "name": "Firefly Mojito",
+      "price": "₱250",
+      "description": ""
+    },
+    {
+      "category": "Cocktails",
+      "name": "Beachfront Bloody Mary",
+      "price": "₱270",
+      "description": ""
+    },
+    {
+      "category": "Cocktails",
+      "name": "Tropical Painkiller",
+      "price": "₱290",
+      "description": ""
+    },
+    {
+      "category": "Cocktails",
+      "name": "San Miguel / Red Horse",
+      "price": "₱90–100",
+      "description": ""
+    },
+    {
+      "category": "Cocktails",
+      "name": "Buko Juice / Iced Tea",
+      "price": "₱80–120",
+      "description": ""
+    },
+    {
+      "category": "Food",
+      "name": "Grilled Seafood Platter",
+      "price": "₱650",
+      "description": ""
+    },
+    {
+      "category": "Food",
+      "name": "Kinilaw (Fish Ceviche)",
+      "price": "₱320",
+      "description": ""
+    },
+    {
+      "category": "Food",
+      "name": "Sizzling Sisig",
+      "price": "₱280",
+      "description": ""
+    },
+    {
+      "category": "Food",
+      "name": "Fresh Fruit Platter",
+      "price": "₱220",
+      "description": ""
+    },
+    {
+      "category": "Food",
+      "name": "Buko Pandan Dessert",
+      "price": "₱150",
+      "description": ""
+    }
+  ],
+  "reviews": [
+    {
+      "rating": 5,
+      "category": "Sunset Vibe",
+      "comment": "The fire dancers had the entire beach on their feet — hands down one of the best nights of our whole Siargao trip. The energy was unreal!",
+      "name": "Mika R.",
+      "location": "Manila",
+      "date_label": "Sep 2026"
+    },
+    {
+      "rating": 5,
+      "category": "DJ & Music",
+      "comment": "Best DJs on the island, hands down. The energy at Cloud 9 every Friday night is unmatched — we didn't want to leave the dance floor.",
+      "name": "Jake T.",
+      "location": "Australia",
+      "date_label": "Aug 2026"
+    },
+    {
+      "rating": 5,
+      "category": "Cocktails",
+      "comment": "Good vibes, great cocktails, and the crowd was insane on Foam Party night. Staff were super friendly too. Coming back for sure!",
+      "name": "Anna L.",
+      "location": "Cebu",
+      "date_label": "Aug 2026"
+    },
+    {
+      "rating": 4,
+      "category": "VIP Table",
+      "comment": "Booked a VIP table for my birthday — bottle service was quick and the view of the beach was perfect. Gets packed after midnight, so come early.",
+      "name": "Daniel K.",
+      "location": "Seoul",
+      "date_label": "Jul 2026"
+    }
+  ],
+  "albums": [
+    {
+      "link": "https://facebook.com/siargaobeachclubph/photos_albums",
+      "photo": "media/albums/lunar-foam-party.jpg",
+      "date_label": "08.29.2026",
+      "photo_count": "108",
+      "title": "Lunar Foam Party"
+    },
+    {
+      "link": "https://facebook.com/siargaobeachclubph/photos_albums",
+      "photo": "media/albums/live-sessions-x-full-moon.jpg",
+      "date_label": "08.28.2026",
+      "photo_count": "79",
+      "title": "Live Sessions x Full Moon"
+    },
+    {
+      "link": "https://facebook.com/siargaobeachclubph/photos_albums",
+      "photo": "media/albums/edm-night-x-english-invasion.jpg",
+      "date_label": "07.03.2026",
+      "photo_count": "69",
+      "title": "EDM Night x English Invasion"
+    },
+    {
+      "link": "https://facebook.com/siargaobeachclubph/photos_albums",
+      "photo": "media/albums/neon-nocturne-lunaris.jpg",
+      "date_label": "06.27.2026",
+      "photo_count": "131",
+      "title": "Neon Nocturne / Lunaris"
+    },
+    {
+      "link": "https://facebook.com/siargaobeachclubph/photos_albums",
+      "photo": "media/albums/pride-party-special.jpg",
+      "date_label": "06.13.2026",
+      "photo_count": "157",
+      "title": "Pride Party Special"
+    },
+    {
+      "link": "https://facebook.com/siargaobeachclubph/photos_albums",
+      "photo": "media/albums/full-moon-foam-party.jpg",
+      "date_label": "05.30.2026",
+      "photo_count": "100",
+      "title": "Full Moon Foam Party"
+    }
+  ]
+}

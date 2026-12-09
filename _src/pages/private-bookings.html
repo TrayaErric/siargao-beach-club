@@ -1,0 +1,77 @@
+---
+title: Private Bookings & VIP Tables | Siargao Beach Club
+description: Reserve a VIP table at Siargao Beach Club — DJ Booth VIP, Stage Front or Beachfront Lounge — with bottle packages from ₱3,500.
+page: private-bookings
+---
+{{hero Private Bookings | media/private-bookings-banner.jpg | Reserve your VIP table — pick your zone, choose a bottle package and we'll take care of the rest.}}
+
+<!-- VIP zones -->
+<section id="vip-zones" class="bg-black py-14 md:py-20 scroll-mt-24">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head text-white">
+      <h2 class="section-title">VIP Zones</h2>
+      <button type="button" data-open-modal="modal-booking" class="btn-finns hidden sm:inline-block text-xs px-6 py-3">Book Online</button>
+    </div>
+    <div class="grid md:grid-cols-3 gap-4">
+      <button type="button" class="floor-preview-zone venue-card !aspect-[4/5] text-left" data-value="DJ Booth VIP">
+        <div class="venue-card-img" style="background-image:url('media/private-bookings-dj-booth-vip-front-row-to-the-d.jpg');"></div>
+        <span class="venue-card-title pr-8">{{t zone.dj-booth-vip.title}}DJ Booth VIP{{/t}}<span class="block mt-2 font-body normal-case font-medium text-sm text-white/75">{{t zone.dj-booth-vip.text}}Front-row to the decks and the dance floor.{{/t}}</span></span>
+        <i data-lucide="arrow-up-right" class="venue-card-arrow w-5 h-5"></i>
+      </button>
+      <button type="button" class="floor-preview-zone venue-card !aspect-[4/5] text-left" data-value="Stage Front">
+        <div class="venue-card-img" style="background-image:url('media/private-bookings-stage-front-best-view-of-live-s.jpg');"></div>
+        <span class="venue-card-title pr-8">{{t zone.stage-front.title}}Stage Front{{/t}}<span class="block mt-2 font-body normal-case font-medium text-sm text-white/75">{{t zone.stage-front.text}}Best view of live sets and fire shows.{{/t}}</span></span>
+        <i data-lucide="arrow-up-right" class="venue-card-arrow w-5 h-5"></i>
+      </button>
+      <button type="button" class="floor-preview-zone venue-card !aspect-[4/5] text-left" data-value="Beachfront Lounge">
+        <div class="venue-card-img" style="background-image:url('media/private-bookings-beachfront-lounge-toes-in-the-s.jpg');"></div>
+        <span class="venue-card-title pr-8">{{t zone.beachfront-lounge.title}}Beachfront Lounge{{/t}}<span class="block mt-2 font-body normal-case font-medium text-sm text-white/75">{{t zone.beachfront-lounge.short}}Toes-in-the-sand seating by the shore.{{/t}}</span></span>
+        <i data-lucide="arrow-up-right" class="venue-card-arrow w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- VIP packages -->
+<section id="vip-packages" class="section-light py-14 md:py-20 scroll-mt-24">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head"><h2 class="section-title">VIP Bottle Packages</h2></div>
+    <div class="grid md:grid-cols-3 gap-4">
+      <div class="package-card text-white">
+        <p class="text-3xl">🌅</p>
+        <h3 class="special-card-title mt-3">{{t package.sunset.name}}Sunset Lounge{{/t}}</h3>
+        <p class="text-white/60 text-sm mt-2">{{t package.sunset.details}}Up to 4 pax • 1 bottle + 4 mixers{{/t}}</p>
+        <p class="package-price mt-6">{{t package.sunset.price}}₱3,500{{/t}}</p>
+        <button type="button" data-open-modal="modal-booking" class="btn-finns-alt mt-6 text-sm px-6 py-3">Reserve</button>
+      </div>
+      <div class="package-card featured text-white relative">
+        <span class="absolute -top-3 left-6 bg-gold text-black text-[10px] font-black uppercase tracking-wider px-3 py-1">Most Popular</span>
+        <p class="text-3xl">🍾</p>
+        <h3 class="special-card-title mt-3">{{t package.champagne.name}}Champagne Showers{{/t}}</h3>
+        <p class="text-white/60 text-sm mt-2">{{t package.champagne.details}}Up to 6 pax • 2 bottles + welcome shots{{/t}}</p>
+        <p class="package-price mt-6">{{t package.champagne.price}}₱6,500{{/t}}</p>
+        <button type="button" data-open-modal="modal-booking" class="btn-finns mt-6 text-sm px-6 py-3">Reserve</button>
+      </div>
+      <div class="package-card text-white">
+        <p class="text-3xl">👑</p>
+        <h3 class="special-card-title mt-3">{{t package.island-king.name}}The Island King{{/t}}</h3>
+        <p class="text-white/60 text-sm mt-2">{{t package.island-king.details}}Up to 10 pax • 3 bottles + server{{/t}}</p>
+        <p class="package-price mt-6">{{t package.island-king.price}}₱10,000{{/t}}</p>
+        <button type="button" data-open-modal="modal-booking" class="btn-finns-alt mt-6 text-sm px-6 py-3">Reserve</button>
+      </div>
+    </div>
+    <p class="mt-6 text-sm text-black/60">
+      <a href="packages.html" class="underline font-semibold">See all packages</a>. Bigger group? Use the price estimator on the <a href="menus.html" class="underline font-semibold">Food &amp; Drink Menus</a> page, or
+      <a href="https://wa.me/{{set contact.whatsapp}}?text=Hi%20Siargao%20Beach%20Club!%20I'd%20like%20to%20inquire%20about%20a%20VIP%20table%20reservation." target="_blank" rel="noopener noreferrer" class="underline font-semibold">chat with us on WhatsApp</a>.
+      See the <button type="button" data-open-modal="modal-vip-terms" class="underline font-semibold">VIP Table Terms</button>.
+    </p>
+  </div>
+</section>
+
+<!-- Floor plan -->
+<section class="bg-black py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head text-white"><h2 class="section-title">Find Your Spot</h2></div>
+  </div>
+  {{include sections/floorplan}}
+</section>

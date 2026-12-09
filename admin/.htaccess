@@ -1,0 +1,22 @@
+# Allow phone photos and the hero video to be uploaded (Apache + mod_php, e.g. WAMP).
+# On hosts running PHP as FastCGI/PHP-FPM the same limits come from .user.ini instead.
+<IfModule mod_php.c>
+  php_value upload_max_filesize 100M
+  php_value post_max_size 110M
+  php_value memory_limit 384M
+  php_value max_execution_time 120
+</IfModule>
+<IfModule mod_php7.c>
+  php_value upload_max_filesize 100M
+  php_value post_max_size 110M
+  php_value memory_limit 384M
+  php_value max_execution_time 120
+</IfModule>
+
+Options -Indexes
+DirectoryIndex index.php
+
+# Only the entry point, its stylesheet and script are public; lib.php is include-only.
+<FilesMatch "^(lib\.php|\.user\.ini)$">
+  Require all denied
+</FilesMatch>

@@ -1,0 +1,39 @@
+---
+title: Upcoming Events | Siargao Beach Club
+description: The weekly party schedule at Siargao Beach Club — Locals Night, Foam Parties, Midweek, Retrospect, Live Sessions and Ladies Night in General Luna, Siargao.
+page: upcoming-events
+---
+{{hero Upcoming Events | media/upcoming-events-banner.jpg | Different vibes, same island energy. A new party every night of the week.}}
+
+<section class="bg-black py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-5 mb-8">
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" class="schedule-filter active px-4 py-2 text-xs font-bold uppercase tracking-wider border border-gold bg-gold text-night-deep transition" data-filter="all">All</button>
+        <button type="button" class="schedule-filter px-4 py-2 text-xs font-bold uppercase tracking-wider border border-night-line text-slate-300 hover:border-gold hover:text-gold transition" data-filter="djs">DJs</button>
+        <button type="button" class="schedule-filter px-4 py-2 text-xs font-bold uppercase tracking-wider border border-night-line text-slate-300 hover:border-gold hover:text-gold transition" data-filter="special">Special Parties</button>
+      </div>
+      <div class="border border-gold/50 px-5 py-3 flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="text-[10px] font-bold uppercase tracking-[0.25em] text-gold">Next Party</span>
+        <span id="countdown-event-name" class="text-white text-sm font-black uppercase">—</span>
+        <span id="countdown-timer" class="text-white/80 text-sm font-mono tabular-nums">--h --m --s</span>
+      </div>
+    </div>
+
+    <div id="events-list" class="border-t border-white/10" data-event-list>
+      {{include sections/event-rows}}
+    </div>
+
+    <div class="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-center text-[11px] font-bold uppercase tracking-wider">
+      <span class="text-gold">{{t note.door-fee}}Door Fee Applies{{/t}}</span><span class="text-white/30">•</span>
+      <span class="text-white/60">Live Band</span><span class="text-white/30">•</span>
+      <span class="text-white/60">DJ Sets</span><span class="text-white/30">•</span>
+      <span class="text-white/60">Firedancers</span><span class="text-white/30">•</span>
+      <span class="text-white/60">After Party</span>
+    </div>
+
+    <div class="mt-12 text-center">
+      <a href="resident-djs.html" class="btn-finns-alt inline-block text-sm px-8 py-3.5">Meet the Resident DJs</a>
+    </div>
+  </div>
+</section>

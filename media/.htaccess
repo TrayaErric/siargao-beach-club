@@ -1,0 +1,15 @@
+# Website photos managed from /admin. File names never change when a photo is replaced,
+# so browsers must re-check with the server instead of showing an old cached copy.
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-cache"
+</IfModule>
+
+Options -Indexes
+
+# Uploads are only ever saved as .jpg/.png/.mp4, but never run scripts from this folder.
+<FilesMatch "\.(php\d?|phtml|phar|pl|py|cgi|sh|tmp)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>

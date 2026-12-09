@@ -1,0 +1,71 @@
+---
+title: The Venue | Siargao Beach Club
+description: Explore Siargao Beach Club — the Main Stage, Red Bar After Party, Beachfront Lounge, DJ Booth VIP and Stage Front zones on Tourism Road, General Luna.
+page: venue
+---
+{{hero The Venue | media/venue-banner.jpg | Two stages, a beachfront lounge and VIP zones — every corner of Siargao Beach Club is built for the party.}}
+
+<section class="bg-black py-14 md:py-20">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10 space-y-16 md:space-y-24">
+
+    <div id="main-stage" class="zone-block scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/venue-main-stage.jpg');"></div>
+      <div>
+        <p class="kicker">{{t venue.main-stage.kicker}}Band / DJs{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t venue.main-stage.title}}Main Stage{{/t}}</h2>
+        <div class="prose-sbc">
+          <p>{{t venue.main-stage.p1}}From local talents to special guests, our stage brings the island to life with epic performances — live bands, DJ sets and firedancers.{{/t}}</p>
+          <p>{{t venue.main-stage.p2}}Feel the beat, dance under the stars, and experience the best DJs and live performances in Siargao.{{/t}}</p>
+        </div>
+        <a href="upcoming-events.html" class="btn-finns inline-block mt-6 text-sm px-7 py-3.5">See What's On</a>
+      </div>
+    </div>
+
+    <div id="red-bar" class="zone-block reverse scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/venue-red-bar.jpg');"></div>
+      <div>
+        <p class="kicker">{{t venue.red-bar.kicker}}After Party{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t venue.red-bar.title}}Red Bar{{/t}}</h2>
+        <div class="prose-sbc"><p>{{t venue.red-bar.text}}When the Main Stage winds down, the Red Bar keeps the after party going until close.{{/t}}</p></div>
+      </div>
+    </div>
+
+    <div id="beachfront-lounge" class="zone-block scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/venue-beachfront-lounge.jpg');"></div>
+      <div>
+        <p class="kicker">{{t venue.beachfront-lounge.kicker}}VIP Zone{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t zone.beachfront-lounge.title}}Beachfront Lounge{{/t}}</h2>
+        <div class="prose-sbc"><p>{{t venue.beachfront-lounge.text}}Toes-in-the-sand seating by the shore. Savor delicious food, refreshing cocktails, and tropical drinks while enjoying the ocean breeze.{{/t}}</p></div>
+        <button type="button" class="venue-book-zone btn-finns mt-6 text-sm px-7 py-3.5 floor-preview-zone" data-value="Beachfront Lounge">Reserve This Zone</button>
+      </div>
+    </div>
+
+    <div id="dj-booth-vip" class="zone-block reverse scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/venue-dj-booth-vip.jpg');"></div>
+      <div>
+        <p class="kicker">{{t venue.dj-booth-vip.kicker}}VIP Zone{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t zone.dj-booth-vip.title}}DJ Booth VIP{{/t}}</h2>
+        <div class="prose-sbc"><p>{{t zone.dj-booth-vip.text}}Front-row to the decks and the dance floor.{{/t}}</p></div>
+        <button type="button" class="btn-finns mt-6 text-sm px-7 py-3.5 floor-preview-zone" data-value="DJ Booth VIP">Reserve This Zone</button>
+      </div>
+    </div>
+
+    <div id="stage-front" class="zone-block scroll-mt-28">
+      <div class="zone-img" style="background-image:url('media/venue-stage-front.jpg');"></div>
+      <div>
+        <p class="kicker">{{t venue.stage-front.kicker}}VIP Zone{{/t}}</p>
+        <h2 class="section-title text-white mt-2">{{t zone.stage-front.title}}Stage Front{{/t}}</h2>
+        <div class="prose-sbc"><p>{{t zone.stage-front.text}}Best view of live sets and fire shows.{{/t}}</p></div>
+        <button type="button" class="btn-finns mt-6 text-sm px-7 py-3.5 floor-preview-zone" data-value="Stage Front">Reserve This Zone</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="venue-map" class="bg-[#0d0d0d] border-t border-white/10 py-14 md:py-20 scroll-mt-24">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-10">
+    <div class="section-head text-white"><h2 class="section-title">Venue Map</h2></div>
+  </div>
+  {{include sections/floorplan}}
+</section>
